@@ -2,7 +2,7 @@
     {
         "entity": "Adli Bilişim Araştırma ve Uygulama Merkezi",
         "url": "https://adlibilisim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.844647",
+        "last_updated": "2026-12-28T18:51:37.080894",
         "items": [
             {
                 "title": "Hukuk ve Teknoloji Buluşmaları #3 - Siber Güvenlik Hukuku: Teori ve Uygulama",
@@ -49,7 +49,7 @@
     {
         "entity": "Ankara Devlet Konservatuvarı",
         "url": "https://adk.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.381886",
+        "last_updated": "2026-12-28T18:51:38.411640",
         "items": [
             {
                 "title": "► Bale Anasanat Dalı Kış Temsili 28-29 Aralık 2026",
@@ -96,7 +96,7 @@
     {
         "entity": "Ağaçişleri Endüstri Mühendisliği Bölümü",
         "url": "https://aem.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:44.099156",
+        "last_updated": "2026-12-28T18:51:33.454813",
         "items": [
             {
                 "title": "2026-2027 Eğitim Yılı Güz Dönemi Lisansüstü Final Sınavları Programı",
@@ -143,7 +143,7 @@
     {
         "entity": "Tıp Fakültesi Adli Tıp Ana Bilim Dalı",
         "url": "https://adlitip.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.600115",
+        "last_updated": "2026-12-28T18:51:34.796284",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Sağlık Bilimleri Enstitüsü \"Postmortem Morfolojik İncelemeler\" Tezsiz Yüksek Lisans Programı\r\n\r\n2025-2026 Eğitim Öğretim Yılı\r\nGüz Yarı Yılı İçin\r\nÖğrenci Alımları Başlıyor.",
@@ -164,9 +164,56 @@
         ]
     },
     {
+        "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+        "url": "https://adea.hacettepe.edu.tr",
+        "last_updated": "2026-12-28T18:51:34.323375",
+        "items": [
+            {
+                "title": "2026-2027 Güz Dönemi Lisans Sınav Programı güncellenmiştir.",
+                "link": "https://fs.hacettepe.edu.tr/adea/dosyalar/Duyurular/SON 2026-2027-GÜZ ALÖ- ALE Lisans SINAV Programı_21.12.26.pdf",
+                "date": "21.12.2026 00:00",
+                "source": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "description": null
+            },
+            {
+                "title": "Dezavantajlı Öğrencilerimiz İçin Bilgi ve Destek Hizmetleri",
+                "link": "https://yde.hacettepe.edu.tr/tr/menu/dezavantajli_ogrenciler-76",
+                "date": "19.10.2026 00:00",
+                "source": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "description": "Üniversitemiz bünyesinde dezavantajlı öğrencilerimize yönelik hizmet veren bir birim bulunmaktadır. H.Ü. Engelli Öğrenci Birimi – Ana Sayfa (https://eob.hacettepe.edu.tr/) İlgili bağlantı üzerinden ilk olarak \"Engel Kaydı\" oluşturunuz, diğer adımlar giriş yaptıktan sonraki ekranda bulunmaktadır."
+            },
+            {
+                "title": "H.Ü. Beytepe Kütüphanesi Oryantasyon Programı",
+                "link": "https://fs.hacettepe.edu.tr/adea/dosyalar/Duyurular/Oryantasyon%20E%C4%9Fitimi%20Hakk%C4%B1nda_Ek_2026-2027%20Oryantasyon%20Program%C4%B1.pdf",
+                "date": "12.10.2026 00:00",
+                "source": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "description": null
+            },
+            {
+                "title": "2026-2027 Güz Yarıyılı Lisansüstü Ders Programı güncellenmiştir",
+                "link": "https://fs.hacettepe.edu.tr/adea/dosyalar/Program - Sınav/Lisansüstü_DersProgramı_06.10.2026.pdf",
+                "date": "06.10.2026 00:00",
+                "source": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "description": null
+            },
+            {
+                "title": "Erasmus Bilgilendirme Toplantısı",
+                "link": "https://fs.hacettepe.edu.tr/adea/dosyalar/Erasmus%20-%20%C3%96%C4%9Frenim%20Hareketlili%C4%9Fi/erasmus_bilgilendirme_toplantisi_beyt_2026.pdf",
+                "date": "06.10.2026 00:00",
+                "source": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "entity": "Alman Dili Eğitimi Ana Bilim Dalı",
+                "description": null
+            }
+        ]
+    },
+    {
         "entity": "Adli Bilimler Yüksek Lisans ve Doktora Programı",
         "url": "https://adlibilimler.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.046260",
+        "last_updated": "2026-12-28T18:51:33.821344",
         "items": [
             {
                 "title": "2026-2027 Güz Yarıyılı Adli Bilimler Yüksek Lisans/Doktora 2. Başvuru Giriş Sınavları Hakkında",
@@ -213,7 +260,7 @@
     {
         "entity": "European Union Office",
         "url": "https://abofisi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:43.783992",
+        "last_updated": "2026-12-28T18:51:31.926174",
         "items": [
             {
                 "title": "HİBESİZ KARMA YOĞUN PROGRAMLAR | ÖĞRENCİ HAREKETLİLİĞİ - ERGOTERAPİ – ROMANYA SEÇİM TAKVİMİ",
@@ -260,7 +307,7 @@
     {
         "entity": "Alman Dili ve Edebiyatı Bölümü",
         "url": "https://ade.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.464307",
+        "last_updated": "2026-12-28T18:51:33.401079",
         "items": [
             {
                 "title": "Önemli Duyuru: ÜNİ 101 Üniversite Yaşamına Giriş” Dersi Hakkında",
@@ -307,7 +354,7 @@
     {
         "entity": "Amerikan Kültürü ve Edebiyatı Bölümü",
         "url": "https://ake.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:45.224450",
+        "last_updated": "2026-12-28T18:51:33.595241",
         "items": [
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş dersini hiç almayan ya da alıp başarısız olan öğrenciler...",
@@ -354,7 +401,7 @@
     {
         "entity": "Aktüerya Bilimleri Bölümü",
         "url": "https://aktuerya.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.064561",
+        "last_updated": "2026-12-28T18:51:53.720304",
         "items": [
             {
                 "title": "ÇAP ve YANDAL Rehberi Hakkında",
@@ -401,8 +448,16 @@
     {
         "entity": "Department of Architecture",
         "url": "https://architecture.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:45.961417",
+        "last_updated": "2026-12-28T18:51:33.114225",
         "items": [
+            {
+                "title": "Announcement on the UNI 101 Introduction to University Life Make-up Programme and Spring Semester Course Registration",
+                "link": "https://architecture.hacettepe.edu.tr/en/announcement_on_the_uni_101_in-210",
+                "date": "28.12.2026 00:00",
+                "source": "Department of Architecture",
+                "entity": "Department of Architecture",
+                "description": "The compulsory course “UNI 101 Introduction to University Life” is being offered online between 21 and 30 December 2026 for students who have not previously taken the course or have failed it. The course is accessible at https://uni101video.hacettepe.edu.tr/login/telafi . The online platform became accessible at 09:00 on 21 December 2026 and will close at 23:55 on 30 December 2026. Students who have not yet accessed the make-up programme as of 24 December 2026 are strongly advised to participate"
+            },
             {
                 "title": "Basamaklar’26 Architecture Student Project Exhibition",
                 "link": "https://architecture.hacettepe.edu.tr/en/basamaklar26_architecture_stud-206",
@@ -434,21 +489,13 @@
                 "source": "Department of Architecture",
                 "entity": "Department of Architecture",
                 "description": "We are pleased to invite you to the first event of our film screening series: Jacques Tati’s Mon Oncle , on Friday, 6 November 2026, at 10:30 AM in the Conference Hall. The film will be shown in French with English subtitles. The Arpel family lives in an ultra-modern villa, where every door, fountain and kitchen appliance works at the push of a button. Across town, in a lively old neighbourhood of crooked streets and noisy cafés, lives Monsieur Hulot, a gentle, absent-minded uncle who never quit"
-            },
-            {
-                "title": "ARTNOUVA Art Fair",
-                "link": "https://architecture.hacettepe.edu.tr/en/artnouva_art_fair-188",
-                "date": "14.10.2026 00:00",
-                "source": "Department of Architecture",
-                "entity": "Department of Architecture",
-                "description": "Hacettepe University Faculty of Architecture will participate in the ARTNOUVA 3rd Art Fair, to be held at ATO Congresium from October 21 to 25, 2026. Curated under the direction of Prof. Dr. Meltem Yılmaz, the exhibition titled “Architecture Is the Most Enduring Art” - Architecture at Hacettepe will introduce visitors to the artistic, cultural, and historical dimensions of architecture. As part of the fair, a talk titled “From Art to Space” will be delivered by Prof. Dr. Meltem Yılmaz , Dean of "
             }
         ]
     },
     {
         "entity": "Arkeoloji Bölümü",
         "url": "https://arkeo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.371977",
+        "last_updated": "2026-12-28T18:51:33.139612",
         "items": [
             {
                 "title": "2026-2027 Güz Yarıyılı Genel Sınav Programı",
@@ -495,7 +542,7 @@
     {
         "entity": "Aile ve Tüketici Bilimleri Bölümü",
         "url": "https://atb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.194699",
+        "last_updated": "2026-12-28T18:51:32.870847",
         "items": [
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş Dersi Telafi Programı (Son Gün: 30 Aralık 2026)",
@@ -542,8 +589,24 @@
     {
         "entity": "Antropoloji Bölümü",
         "url": "https://antropoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.089555",
+        "last_updated": "2026-12-28T18:51:36.282360",
         "items": [
+            {
+                "title": "2026-2027 Öğretim Yılı Güz Dönemi Ek Sınav Tarihleri",
+                "link": "https://antropoloji.hacettepe.edu.tr/tr/20262027_ogretim_yili_guz_done-436",
+                "date": "28.12.2026 00:00",
+                "source": "Antropoloji Bölümü",
+                "entity": "Antropoloji Bölümü",
+                "description": "2026-2027 Öğretim Yılı Güz Dönemi Ek Sınav Tarihleri için tıklayınız ."
+            },
+            {
+                "title": "2026-2027 Öğretim Yılı Güz Dönemi Final Sınav Tarihleri",
+                "link": "https://antropoloji.hacettepe.edu.tr/tr/20262027_ogretim_yili_guz_done-434",
+                "date": "28.12.2026 00:00",
+                "source": "Antropoloji Bölümü",
+                "entity": "Antropoloji Bölümü",
+                "description": "2026-2027 Öğretim Yılı Güz Dönemi Final Sınav Tarihleri için tıklayınız ."
+            },
             {
                 "title": "SOS104/14 Sosyolojiye Giriş dersinin bilgileri güncellenmiştir!",
                 "link": "https://antropoloji.hacettepe.edu.tr/tr/sos10414_sosyolojiye_giris_der-432",
@@ -567,29 +630,13 @@
                 "source": "Antropoloji Bölümü",
                 "entity": "Antropoloji Bölümü",
                 "description": "Dersin kodu Dersin Adı Sınav Tarihi Sınav Saati Sınav Yeri ANT 403 Diş Antropolojisi 24 Temmuz 2026 10:00 Bölüm Toplantı Odası ANT 408 Sosyobiyoloji 21 Temmuz 2026 10:00 Bölüm Toplantı Odası ANT 413 Beden Antropolojisi 20 Temmuz 2026 10:00 Bölüm Toplantı Odası ANT 419 Ölü Gömme Gelenekleri 22 Temmuz 2026 10:00 Bölüm Toplantı Odası"
-            },
-            {
-                "title": "2026 Güz Dönemi Yüksek Lisans ve Doktora Mülakatlarına Girecek Öğrencilerin Listesi",
-                "link": "https://antropoloji.hacettepe.edu.tr/tr/2026_guz_donemi_yuksek_lisans_-426",
-                "date": "06.07.2026 00:00",
-                "source": "Antropoloji Bölümü",
-                "entity": "Antropoloji Bölümü",
-                "description": "Aday No T.C.Kimlik No Adı Soyadı Program 11031 219******** AH*** KE*** Yüksek Lisans 12054 158******** AL*** BA*** Yüksek Lisans 11745 343******** AY*** ÖZ*** Yüksek Lisans 11177 271******** EM*** CA*** Yüksek Lisans 11247 664******** İB*** ME*** Yüksek Lisans 11269 111******** İL*** TO*** Yüksek Lisans 12151 174******** İR*** BA*** Yüksek Lisans 12266 398******** İR*** ÖZ*** Yüksek Lisans 11016 489******** ME*** EK*** Yüksek Lisans 10849 123******** MU*** TU*** Yüksek Lisans 10937 339******** Ö"
-            },
-            {
-                "title": "AİT Üç Ders Sınavı Tarihleri",
-                "link": "https://antropoloji.hacettepe.edu.tr/tr/ait_uc_ders_sinavi_tarihleri-424",
-                "date": "29.06.2026 00:00",
-                "source": "Antropoloji Bölümü",
-                "entity": "Antropoloji Bölümü",
-                "description": "Dersin Adı Atatürk İlkeleri ve İnkılap Tarihi I Atatürk İlkeleri ve İnkılap Tarihi II Sınav Tarihi 20 Temmuz 2026 Pazartesi Sınav Saati 15.00 Sınav Yeri Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü Seminer Salonu Sınav Sorumlusu Doç. Dr. Ferit Salim SANLI"
             }
         ]
     },
     {
         "entity": "Aşı Enstitüsü",
         "url": "https://asienstitusu.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.288280",
+        "last_updated": "2026-12-28T18:51:35.556025",
         "items": [
             {
                 "title": "2026-2027 GÜZ FİNAL TAKVİMİ",
@@ -636,7 +683,7 @@
     {
         "entity": "Bilimsel Araştırma Projeleri Koordinasyon Birimi",
         "url": "https://bap.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.077311",
+        "last_updated": "2026-12-28T18:51:34.524683",
         "items": [
             {
                 "title": "Kapsamlı, Katılımlı ve Altyapı projelerine yönelik çağrılar 23 Kasım 2026 tarihi itibarıyla başvuruya açılmıştır.",
@@ -683,7 +730,7 @@
     {
         "entity": "Biyoloji Eğitimi Ana Bilim Dalı",
         "url": "https://beabd.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.060679",
+        "last_updated": "2026-12-28T18:51:37.235651",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Sınav Programına erişmek için tıklayınız.",
@@ -730,7 +777,7 @@
     {
         "entity": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
         "url": "https://bbbf.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.949468",
+        "last_updated": "2026-12-28T18:51:35.182713",
         "items": [
             {
                 "title": "Fakültemiz Yapay Zekâ ve Veri Mühendisliği lisans programı ile yeni döneme başlıyor...",
@@ -753,7 +800,7 @@
     {
         "entity": "Beslenme ve Diyetetik Bölümü",
         "url": "https://bdb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:45.805684",
+        "last_updated": "2026-12-28T18:51:34.766192",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Final Sınav Takvimi (Güncel)",
@@ -800,7 +847,7 @@
     {
         "entity": "Beden Eğitimi ve Spor Anabilim Dalı",
         "url": "https://bedenegitimivespor.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.653052",
+        "last_updated": "2026-12-28T18:51:37.407272",
         "items": [
             {
                 "title": "2026–2027 Bahar Yarıyılı Lisansüstü Başvuruları",
@@ -847,7 +894,7 @@
     {
         "entity": "Beden Eğitimi ve Spor Öğretmenliği Bölümü",
         "url": "https://beo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.530367",
+        "last_updated": "2026-12-28T18:51:38.097288",
         "items": [
             {
                 "title": "Bölümümüzden TÜBED 2026 Kongresi'ne Katılım",
@@ -894,7 +941,7 @@
     {
         "entity": "Bilgi İşlem Daire Başkanlığı",
         "url": "https://bidb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:45.504102",
+        "last_updated": "2026-12-28T18:51:33.217967",
         "items": [
             {
                 "title": "Microsoft OneDrive Depolama Kotaları Hakkında Bilgilendirme",
@@ -941,7 +988,7 @@
     {
         "entity": "Beytepe Anaokulu",
         "url": "https://beytepeanaokulu.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.094473",
+        "last_updated": "2026-12-28T18:51:37.197515",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Anaokulları 2026-2027 Eğitim Yılı 'Kesin Kayıt' İlanı",
@@ -988,7 +1035,7 @@
     {
         "entity": "Biyoinformatik Anabilim Dalı",
         "url": "https://biyoinformatik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.568860",
+        "last_updated": "2026-12-28T18:51:36.493879",
         "items": [
             {
                 "title": "Biyoinformatik Anabilim Dalı'nın 2025-2026 Bahar dönemi yüksek lisans mülakatları 28.01.2026",
@@ -1035,7 +1082,7 @@
     {
         "entity": "Biyoloji Bölümü",
         "url": "https://biology.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.241598",
+        "last_updated": "2026-12-28T18:51:33.997183",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Yüksek Lisans ve Doktora Seminerleri 28 Aralık 2026 - 7 Ocak 2027 tarihleri ara...",
@@ -1082,7 +1129,7 @@
     {
         "entity": "Bulaşıcı Olmayan Hastalıkların Önlenmesi İşbirliği ve Araştırma Merkezi (BOHAM)",
         "url": "https://boham.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.218191",
+        "last_updated": "2026-12-28T18:51:33.910971",
         "items": [
             {
                 "title": "Bulaşıcı Olmayan Hastalıkların Önlenmesi İşbirliği ve Araştırma Merkezine hoşgeldiniz!",
@@ -1097,7 +1144,7 @@
     {
         "entity": "Biyoistatistik Anabilim Dalı",
         "url": "https://biyoistatistik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:48.003423",
+        "last_updated": "2026-12-28T18:51:35.722887",
         "items": [
             {
                 "title": "21.12.2026 tarihinde saat 11.30–12.30 arasında A2 Toplantı Salonu’nda Biyoistatistik Anabilim Dalı Semineri gerçekleştirilecektir.",
@@ -1144,7 +1191,7 @@
     {
         "entity": "Biyomühendislik Anabilim Dalı",
         "url": "https://biyomuh.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:46.430828",
+        "last_updated": "2026-12-28T18:51:33.658340",
         "items": [
             {
                 "title": "ÖNEMLİ !! Tez Konusu ve Tez Önerisi Hakkında",
@@ -1191,7 +1238,7 @@
     {
         "entity": "Environmental Engineering Department",
         "url": "https://cevre.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.901215",
+        "last_updated": "2026-12-28T18:51:38.060589",
         "items": [
             {
                 "title": "December 25, 2026 - Graduate Student Seminars (Damla Bektaş, Eda Sinoplu, Özlem Sak, Zeynep Aleyna Aydın)",
@@ -1238,7 +1285,7 @@
     {
         "entity": "Çevre Eğitimi, Kuş Araştırma ve Halkalama Merkezi",
         "url": "https://cekam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:53.501038",
+        "last_updated": "2026-12-28T18:51:39.518675",
         "items": [
             {
                 "title": "Üniversitemizin Beytepe Yerleşkesindeki Kuş Türleri İle İlgili Detaylı Verileri İçeren Araştırmamız Yayımlandı. Ulaşmak İçin Tıklayınız.",
@@ -1277,7 +1324,7 @@
     {
         "entity": "Civil Engineering Department",
         "url": "https://ce.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.342990",
+        "last_updated": "2026-12-28T18:51:37.549198",
         "items": [
             {
                 "title": "2026-27 Fall Final Exam Schedule",
@@ -1324,7 +1371,7 @@
     {
         "entity": "Bilişim Enstitüsü",
         "url": "https://bilisim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:48.433614",
+        "last_updated": "2026-12-28T18:51:36.225210",
         "items": [
             {
                 "title": "BEB650 “TEMEL BİLGİ VE İLETİŞİM TEKNOLOJİLERİ KULLANIMI” Dersi 2026‐2027 Güz Dönemi Genel, Güz Ek ve Bütünleme Sınavları",
@@ -1371,7 +1418,7 @@
     {
         "entity": "Çocuk Gelişimi Bölümü",
         "url": "https://cge.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.807351",
+        "last_updated": "2026-12-28T18:51:39.509389",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Final ve Ek Sınav Takvimi için tıklayınız.",
@@ -1418,7 +1465,7 @@
     {
         "entity": "Çocuk Gelişimi Uygulama ve Araştırma Merkezi",
         "url": "https://cogaum.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.196355",
+        "last_updated": "2026-12-28T18:51:37.765614",
         "items": [
             {
                 "title": "Gelişimsel Erken Müdahale Sempozyumu için tıklayınız.",
@@ -1465,8 +1512,16 @@
     {
         "entity": "Kimya Mühendisliği Bölümü",
         "url": "https://cheng.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.094159",
+        "last_updated": "2026-12-28T18:51:36.097172",
         "items": [
+            {
+                "title": "28.12.2026 tarihi itibariyle güncellenen 2026-2027 Güz Dönemi Final Sınav Programı İçin Tıklayınız",
+                "link": "https://fs.hacettepe.edu.tr/cheng/281226%202026-2027_Guz_Donemi_Final_Sinav_Programi%20web.pdf",
+                "date": "28.12.2026 00:00",
+                "source": "Kimya Mühendisliği Bölümü",
+                "entity": "Kimya Mühendisliği Bölümü",
+                "description": null
+            },
             {
                 "title": "İstiklal Bilim ve Teknoloji Üniversitesi 2026-2027 Eğitim-Öğretim Yılı Bahar Dönemi Lisansüstü Programlara Öğrenci Alımı Başvuru Duyurusu",
                 "link": "https://fs.hacettepe.edu.tr/cheng/251226%20849517_K%C4%B1lavuz%20Haber%20G%C3%B6rseli%20(1%20Sayfa).jpeg",
@@ -1498,21 +1553,13 @@
                 "source": "Kimya Mühendisliği Bölümü",
                 "entity": "Kimya Mühendisliği Bölümü",
                 "description": null
-            },
-            {
-                "title": "Sinop Üniversitesi Lisansüstü Öğrenci Alım İlanı",
-                "link": "https://fs.hacettepe.edu.tr/cheng/251226%20sinop.pdf",
-                "date": "25.12.2026 00:00",
-                "source": "Kimya Mühendisliği Bölümü",
-                "entity": "Kimya Mühendisliği Bölümü",
-                "description": null
             }
         ]
     },
     {
         "entity": "Kimya Bölümü",
         "url": "https://chem.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.641389",
+        "last_updated": "2026-12-28T18:51:38.570226",
         "items": [
             {
                 "title": "KİM 215-1,2,3 Anorganik Kimya I, KİM 319 Anorganik Kimya III ve KİM 347 Anorganik Kimya Lab.derslerinin TELAFİ sınavları hk.",
@@ -1559,7 +1606,7 @@
     {
         "entity": "Tıp Fakültesi İç Hastalıkları Anabilim Dalı",
         "url": "https://dahiliye.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:49.382140",
+        "last_updated": "2026-12-28T18:51:35.723144",
         "items": [
             {
                 "title": "İç Hastalıkları Anabilim Dalı Web Sayfasına Hoşgeldiniz,",
@@ -1574,7 +1621,7 @@
     {
         "entity": "Destek Hizmetleri Müdürlüğü",
         "url": "https://destekhizmetleri.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:47.319975",
+        "last_updated": "2026-12-28T18:51:36.031235",
         "items": [
             {
                 "title": "Beytepe Yerleşkesi",
@@ -1589,7 +1636,7 @@
     {
         "entity": "Çağdaş Türk Lehçeleri ve Edebiyatları Bölümü",
         "url": "https://ctl.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.594522",
+        "last_updated": "2026-12-28T18:51:37.364271",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi FİNAL Sınav Programı (GÜNCEL-23.12.2026)",
@@ -1636,7 +1683,7 @@
     {
         "entity": "Eğitim Bilimleri Bölümü",
         "url": "https://ebb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.746792",
+        "last_updated": "2026-12-28T18:51:39.349160",
         "items": [
             {
                 "title": "2026-2027 Eğitim ve Öğretim Yılı Güz Dönemi EGT Final Sınav Programı için tıklayınız. (Bu belgeyi daima çevrimiçi olarak kullanınız.)",
@@ -1675,7 +1722,7 @@
     {
         "entity": "İktisat Bölümü",
         "url": "https://econ.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.889602",
+        "last_updated": "2026-12-28T18:51:37.637932",
         "items": [
             {
                 "title": "Normal öğrenim süresi içinde olan öğrencilerin dilekçe başvurularında dikkat etmesi gereken konular ve şemalar için tıklayınız.",
@@ -1722,7 +1769,7 @@
     {
         "entity": "Diş Hekimliği Fakültesi",
         "url": "https://dis.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.732880",
+        "last_updated": "2026-12-28T18:51:42.720790",
         "items": [
             {
                 "title": "2026- DUS 2. Dönem Yerleştirme Sonuçlarına göre Fakültemizi kazanan adayların Dikkatine !!!",
@@ -1769,7 +1816,7 @@
     {
         "entity": "Eczacılık Fakültesi",
         "url": "https://eczacilik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.704931",
+        "last_updated": "2026-12-28T18:51:38.301711",
         "items": [
             {
                 "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Ara Sınav Programı",
@@ -1816,7 +1863,7 @@
     {
         "entity": "Edebiyat Fakültesi",
         "url": "https://edebiyat.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.356590",
+        "last_updated": "2026-12-28T18:51:39.769318",
         "items": [
             {
                 "title": "2026-2027 Öğretim Yılı Güz ve Bahar Dönemleri Program Dışı Öğrenmelerin Tanınması Başvuru ve Değerlendirme İşlemleri",
@@ -1863,7 +1910,7 @@
     {
         "entity": "Eğitim Bilimleri Enstitüsü",
         "url": "https://egitimbilimlerienstitusu.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.923125",
+        "last_updated": "2026-12-28T18:51:37.815095",
         "items": [
             {
                 "title": "Hafıza Teknikleri ve Kalıcı Öğrenme\r\n\r\nKonuşmacı: Soner Polat\r\n\r\nTarih: 02 Aralık 2026\r\n\r\nSaat: 20.00\r\n\r\nZoom: \r\nToplantı Kimliği: 973 4617 2857\r\nParola: 456426",
@@ -1910,7 +1957,7 @@
     {
         "entity": "Eğitim Fakültesi",
         "url": "https://egitim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:51.125654",
+        "last_updated": "2026-12-28T18:51:37.011370",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi, Pedagojik Formasyon Eğitimi Sertifika Programı, Mezun Grubu, Genel Sınav Takvimi",
@@ -1957,7 +2004,7 @@
     {
         "entity": "Eğitim Komisyonu",
         "url": "https://egitimkomisyonu.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:51.701128",
+        "last_updated": "2026-12-28T18:51:37.101186",
         "items": [
             {
                 "title": "2027-2028 Öğretim Yılı Önlisans/Lisans/Lisansüstü Ders Program Güncelleme ve Değişiklik Takvimi",
@@ -1988,7 +2035,7 @@
     {
         "entity": "Engelli Öğrenci Birimi",
         "url": "https://eob.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.839169",
+        "last_updated": "2026-12-28T18:51:39.966453",
         "items": [
             {
                 "title": "Her Öğrenci İçin Eşit Erişim, Eşit Fırsat",
@@ -2035,7 +2082,7 @@
     {
         "entity": "Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji Anabilim Dalı",
         "url": "https://enfeksiyon.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:51.758034",
+        "last_updated": "2026-12-28T18:51:37.874937",
         "items": [
             {
                 "title": "Antimikrobiyal Yönetişim Sertifikalı Online Eğitim Programı",
@@ -2058,7 +2105,7 @@
     {
         "entity": "Eğitim Programları ve Öğretim Anabilim Dalı",
         "url": "https://epo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.631461",
+        "last_updated": "2026-12-28T18:51:41.650406",
         "items": [
             {
                 "title": "Yeni 2025-2026 Öğretim Yılı Bahar Dönemi Eğitim Bilimleri Anabilim Dalı Lisansüstü Programı için tıklayınız.",
@@ -2105,7 +2152,7 @@
     {
         "entity": "Fen Bilgisi Öğretmenliği Ana Bilim Dalı",
         "url": "https://fbo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.333206",
+        "last_updated": "2026-12-28T18:51:41.492794",
         "items": [
             {
                 "title": "ÜNİ101 dersi kapsamında tespit edilen, bu dersi hiç almayan ya da alıp başarısız olan ekteki listede...",
@@ -2152,7 +2199,7 @@
     {
         "entity": "Eğitim Yönetimi Ana Bilim Dalı",
         "url": "https://eytpe.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.856157",
+        "last_updated": "2026-12-28T18:51:40.129978",
         "items": [
             {
                 "title": "2025-2026 Eğitim Öğretim Yılı Bahar Dönemi Lisansüstü Ders Programı açıklanmıştır.(Bu belgeyi daima çevrimiçi olarak kullanınız.)",
@@ -2199,7 +2246,7 @@
     {
         "entity": "Fizik Eğitimi Ana Bilim Dalı",
         "url": "https://feabd.hacettepe.edu.tr/tr/duyurular",
-        "last_updated": "2026-12-27T15:14:53.575495",
+        "last_updated": "2026-12-28T18:51:39.052795",
         "items": [
             {
                 "title": "2026-2027 Akademik Yılı Güz Dönemi Sınav Programı Hk.2026-10-15 14:00:00",
@@ -2238,7 +2285,7 @@
     {
         "entity": "Fen Bilimleri Enstitüsü",
         "url": "https://fenbilimleri.hacettepe.edu.tr/tr/duyuru/duyurular",
-        "last_updated": "2026-12-27T15:14:52.957964",
+        "last_updated": "2026-12-28T18:51:38.833983",
         "items": [
             {
                 "title": "2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı Yönetmelik Değişiklikleri ve Ders Seçimi Hakkında Önemli Duyuru",
@@ -2285,8 +2332,16 @@
     {
         "entity": "Felsefe Bölümü",
         "url": "https://felsefe.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.026240",
+        "last_updated": "2026-12-28T18:51:38.737024",
         "items": [
+            {
+                "title": "2026-2027 Güz Dönemi Felsefe Bölümü Lisans Programı Final Sınav Takvimi (Güncellenmiştir)",
+                "link": "https://fs.hacettepe.edu.tr/felsefe/2026-2027%20G%C3%BCz%20D%C3%B6nemi/SINAV%20TAKV%C4%B0M%C4%B0%2028%20Aral%C4%B1k.pdf",
+                "date": "28.12.2026 00:00",
+                "source": "Felsefe Bölümü",
+                "entity": "Felsefe Bölümü",
+                "description": null
+            },
             {
                 "title": "2026-2027 Güz Dönemi Felsefe Bölümü Sınav TakvimiGüncelleme Notu: FEL253 Değer Felsefesi ara sınav saati 11.00 olarak güncellenmiştir.",
                 "link": "https://fs.hacettepe.edu.tr/felsefe/2026-2027%20G%C3%BCz%20D%C3%B6nemi/felsefe_lisans_sinav_takvimi%20(1)%20(2).pdf",
@@ -2318,21 +2373,13 @@
                 "source": "Felsefe Bölümü",
                 "entity": "Felsefe Bölümü",
                 "description": "Asistan olarak çalışmaya başladığı 1980 yılından emekli olduğu 2025 yılına kadar bölümümüzde öğretim üyesi olarak çalışan, sayısız öğrenci yetiştiren, felsefe ve bilim literatürüne önemli çeviriler kazandıran ve değerli katkılarda bulunan kıymetli hocamız Prof. Dr. Aziz Kurtuluş Dinçer 'i erken kaybetmenin derin acısını yaşıyoruz. Ailesinin, öğrencilerinin, dostlarının ve meslektaşlarının başı sağ olsun. Hocamızın cenazesi yarın (2 Ekim) öğle namazını müteakip Karşıyaka Mezarlığı'na defnedilecek"
-            },
-            {
-                "title": "Pedagojik Formasyon Eğitimi Başvuruları Hakkında",
-                "link": "https://felsefe.hacettepe.edu.tr/tr/pedagojik_formasyon_egitimi-684",
-                "date": "22.09.2026 00:00",
-                "source": "Felsefe Bölümü",
-                "entity": "Felsefe Bölümü",
-                "description": "Pedagojik Formasyon Eğitimi almak isteyen öğrencilerimizin 23 Eylül öğle arasına kadar formasyon eğitimi almak istediklerine dair bir dilekçe ve transkript ekiyle bölüm sekreterliğine başvurması gerekmektedir. Bu dönem 3. ve 4. sınıf olan öğrencilerin başvuruları kabul edilecektir ve kontenjan sınırlıdır . Başvuran öğrencilerin 16'şar kredi Psikoloji ve Sosyoloji derslerini tamamlamış olması gerekmektedir. Dilekçede aşağıdaki bilgiler yer almalıdır: Ad-Soyad: TC NO: Öğrenci No: Son Döneme ait AG"
             }
         ]
     },
     {
         "entity": "Fransız Dili Eğitimi Anabilim Dalı",
         "url": "https://fdo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.849981",
+        "last_updated": "2026-12-28T18:51:38.840658",
         "items": [
             {
                 "title": "2026- 2027 Güz Dönemi Lisans Genel Sınav Programı",
@@ -2363,7 +2410,7 @@
     {
         "entity": "Fizyoloji Ana Bilim Dalı",
         "url": "https://fizyoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.684516",
+        "last_updated": "2026-12-28T18:51:38.151122",
         "items": [
             {
                 "title": "Fizyoloji Anabilim Dalı 2026 Yaz Stajı",
@@ -2386,7 +2433,7 @@
     {
         "entity": "Gıda Mühendisliği Bölümü",
         "url": "https://food.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.533134",
+        "last_updated": "2026-12-28T18:51:37.494880",
         "items": [
             {
                 "title": "GMÜ 225-Genel Mikrobiyoloji Laboratuvarı dersi kapsamında mikrobiyoloji laboratuvarlarının akreditas...",
@@ -2433,7 +2480,7 @@
     {
         "entity": "Fizik Tedavi ve Rehabilitasyon Fakültesi",
         "url": "https://ftrfakulte.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.896514",
+        "last_updated": "2026-12-28T18:51:40.188995",
         "items": [
             {
                 "title": "GÜNCELLENDİ 2026–2027 Eğitim-Öğretim Yılı Güz Dönemi Final Programı",
@@ -2480,7 +2527,7 @@
     {
         "entity": "Uluslararası Gıda Biyogüvenlik ve Biyoteknoloji Araştırma ve Yayım Merkezi (IFBBC)",
         "url": "https://foodbiotech.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.849332",
+        "last_updated": "2026-12-28T18:51:41.025245",
         "items": [
             {
                 "title": "Gıda Mikrobiyolojisinde Bakteriyel Metagenom Dizileme İçin Uygulamalı Biyoinformatik Yaklaşımlar konulu eğitimimize davetlisiniz!",
@@ -2527,16 +2574,8 @@
     {
         "entity": "Harita Mühendisliği Bölümü",
         "url": "https://geomatik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:51.262951",
+        "last_updated": "2026-12-28T18:51:38.112606",
         "items": [
-            {
-                "title": "2026-2027 Güz Dönemi Ek Sınav Programı",
-                "link": "https://fs.hacettepe.edu.tr/geomatik/Duyuru%20%C4%B0%C3%A7erikleri/26-27G%C3%BCz/2026-2027%20G%C3%BCz%20S%C4%B1nav%20Takvimi%20-%20ek.pdf",
-                "date": "25.12.2026 00:00",
-                "source": "Harita Mühendisliği Bölümü",
-                "entity": "Harita Mühendisliği Bölümü",
-                "description": null
-            },
             {
                 "title": "2026-2027 Güz Dönemi Final Sınav Programı",
                 "link": "https://fs.hacettepe.edu.tr/geomatik/Duyuru%20%C4%B0%C3%A7erikleri/26-27G%C3%BCz/2026-2027%20G%C3%BCz%20S%C4%B1nav%20Takvimi%20-%20final.pdf",
@@ -2568,13 +2607,21 @@
                 "source": "Harita Mühendisliği Bölümü",
                 "entity": "Harita Mühendisliği Bölümü",
                 "description": null
+            },
+            {
+                "title": "Lisans Mezuniyet Koşulları (GÜNCEL)",
+                "link": "https://fs.hacettepe.edu.tr/geomatik/Duyuru%20%C4%B0%C3%A7erikleri/mezuniyet_2026_son.pdf",
+                "date": "04.02.2026 00:00",
+                "source": "Harita Mühendisliği Bölümü",
+                "entity": "Harita Mühendisliği Bölümü",
+                "description": null
             }
         ]
     },
     {
         "entity": "Güzel Sanatlar Fakültesi",
         "url": "https://gsf.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:53.635826",
+        "last_updated": "2026-12-28T18:51:39.837324",
         "items": [
             {
                 "title": "YENİİKLİM DİYALOGLARI'' KARMA SERGİ",
@@ -2605,7 +2652,7 @@
     {
         "entity": "Türk Halkbilimi Bölümü",
         "url": "https://halkbilimi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.668389",
+        "last_updated": "2026-12-28T18:51:42.253613",
         "items": [
             {
                 "title": "Mitolojik Bellekten Ekolojik Bilince: Türk Halk Türkülerinde Doğa Algısı Konferansı",
@@ -2652,7 +2699,7 @@
     {
         "entity": "Gitar Bölümü",
         "url": "https://gitar.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:54.765890",
+        "last_updated": "2026-12-28T18:51:40.205473",
         "items": [
             {
                 "title": "Kadınlar Günü Konseri",
@@ -2675,7 +2722,7 @@
     {
         "entity": "Grafik Bölümü",
         "url": "https://grafik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:52.209934",
+        "last_updated": "2026-12-28T18:51:38.380354",
         "items": [
             {
                 "title": "YENİ 2027 STAJ TAKVİMİNE ULAŞMAK İÇİN TIKLAYIN",
@@ -2706,8 +2753,16 @@
     {
         "entity": "Güzel Sanatlar Enstitüsü",
         "url": "https://gse.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.328560",
+        "last_updated": "2026-12-28T18:51:40.283075",
         "items": [
+            {
+                "title": "GSE Seminerleri - 6 - \"Işıksız Görmek - Eşref Armağan'ın Sanatında Fizik, Perspektif ve İrade\" Öğr. Gör. Dr. Gözde Bayazıt Sekitmen",
+                "link": "https://gse.hacettepe.edu.tr/tr/<img_src=fshacettepeedutrgsedo-1952",
+                "date": "27.12.2026 00:00",
+                "source": "Güzel Sanatlar Enstitüsü",
+                "entity": "Güzel Sanatlar Enstitüsü",
+                "description": "Hacettepe Üniversitesi Güzel Sanatlar Enstitüsü Seminerleri – 6 - 29 Aralık 2026, 14.00 Dr. Gözde Bayazıt Sekitmen, Abant İzzet Baysal Üniversitesi Fizik Bölümü mezunudur. Hacettepe Üniversitesi Temiz Tükenmez Enerjiler Anabilim Dalı’nda yüksek lisans ve doktora çalışmalarını tamamlamıştır. Bor tabanlı ve gözenekli nanomalzemelerin sentezi, hidrojen üretimi ve depolanması ile enerji depolama teknolojileri üzerine araştırmalar yürütmekte ve Küçük Açılı X-ışını Saçılması (SAXS) tekniğiyle nanoyapı"
+            },
             {
                 "title": "2026-2027 Eğitim Öğretim Yılı Bahar Dönemi Yatay Geçiş Kontenjanları",
                 "link": "https://fs.hacettepe.edu.tr/gse/dosyalar/2026-2027Bahar%20Yar%C4%B1y%C4%B1l%20Yatay%20Ge%C3%A7i%C5%9F%20Kontenjan%20.pdf",
@@ -2739,21 +2794,13 @@
                 "source": "Güzel Sanatlar Enstitüsü",
                 "entity": "Güzel Sanatlar Enstitüsü",
                 "description": "PlantArt’26 Sergi Projesi, Hacettepe Üniversitesi Güzel Sanatlar Fakültesi Grafik Anasanat Dalı öğretim üyesi Prof. Dr. Banu Bulduk Türkmen’in sergi yapımcılığı ve proje yürütücülüğünde, Hacettepe Üniversitesi Eczacılık Fakültesi’nden Doç. Dr. Golshan Zare ve Biyolojik Çeşitlilik Araştırma ve Uygulama Merkezi’nden Dr. Şenay Boyraz Topaloğlu’nun bilim danışmanlığında gerçekleştirilmiştir. Sergi Katılımcıları: Ali Enes Aldur Banu Bulduk Türkmen Büşra Uçar Cemile Kaplan Çağrı Kaş Eda Erkan Elif Bek"
-            },
-            {
-                "title": "GSE Seminerleri - 5 - \"Lisansüstü Eğitimi Yeniden Düşünmek\" Prof. Dr. Ayhan ÖZER",
-                "link": "https://gse.hacettepe.edu.tr/tr/menu/gse_seminerleri_5_lisansustu_egitim-166",
-                "date": "16.10.2026 00:00",
-                "source": "Güzel Sanatlar Enstitüsü",
-                "entity": "Güzel Sanatlar Enstitüsü",
-                "description": "Hacettepe Üniversitesi Güzel Sanatlar Enstitüsü Seminerleri – 5 Prof. Dr. Ayhan Özer Güzel Sanatlar Enstitüsü Seminerleri’nin 5. konuğu Prof. Dr. Ayhan Özer, güzel sanatlar alanındaki lisansüstü programlarda tamamlanmış tez çalışmalarını akademik ölçütler ve veriler doğrultusunda yapay zekâ aracılığıyla yeniden değerlendirme konusunu ele alacak; bu sürece eleştirel bir bakış sunacaktır. Prof. Dr. Ayhan Özer, 1977 yılında Gaziantep’te doğdu. Lisans eğitimini 2001 yılında Mustafa Kemal Üniversites"
             }
         ]
     },
     {
         "entity": "Afet Araştırma ve Uygulama Merkezi (HAMER)",
         "url": "https://hamer.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.817063",
+        "last_updated": "2026-12-28T18:51:37.805191",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Afet Tıbbı Uygulama ve Araştırma Merkezi (HAMER) tarafından 13 Ekim Dünya Afe...",
@@ -2768,7 +2815,7 @@
     {
         "entity": "Arı ve Arı Ürünleri Uygulama ve Araştırma Merkezi (HARÜM)",
         "url": "https://harum.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:57.315180",
+        "last_updated": "2026-12-28T18:51:41.771168",
         "items": [
             {
                 "title": "Yeniköy Kemerköy Enerji ile Milas Ziraat Odası iş birliğinde düzenlenen ‘Topraktan Geleceğe: Arıcılık ve Maden Rehabilitasyonu Çalıştayı’ Milas Ziraat Odası’nda 14.09.2026 tarihinde gerçekleştirildi.",
@@ -2815,7 +2862,7 @@
     {
         "entity": "Hayat Boyu Öğrenme ve Yetişkin Eğitimi Ana Bilim Dalı",
         "url": "https://hbo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:50.757001",
+        "last_updated": "2026-12-28T18:51:37.834477",
         "items": [
             {
                 "title": "Hayat Boyu Öğrenme Semineri 4 Duyurusu Hk.",
@@ -2854,7 +2901,7 @@
     {
         "entity": "Halk Sağlığı Enstitüsü",
         "url": "https://halksagligiens.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.009765",
+        "last_updated": "2026-12-28T18:51:40.808630",
         "items": [
             {
                 "title": "Prof. Dr. Ü.Şevkat BAHAR ÖZVARIŞ \r\nEMEKLİLİK TÖRENİ\r\n27.02.2026",
@@ -2901,7 +2948,7 @@
     {
         "entity": "Tıp Fakültesi Halk Sağlığı Anabilim Dalı",
         "url": "https://halksagligi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:10.369670",
+        "last_updated": "2026-12-28T18:51:54.003658",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı tarafından dört modül içeriğiyle sürdürülmesi planlanan “35. Halk Sağlığı Tıpta Uzmanlık Eğitimi” bulaşıcı hastalıklar,epidemiyoloji, (genel) halk sağlığı; kavramsal yaklaşımlar,halk sağlığı uygulamalarında biyoistatistik , küresel/uluslararası sağlık, sağlık demografisi, sağlık ekonomisi ve sağlık yönetimi” konularının yer aldığı birinci modül ile 12 Ocak 2027 tarihinde başlayacaktır. Birinci modülün 26 Şubat 2027 tarihine kadar sürmesi planlanmaktadır. Dersler; Salı, Çarşamba, Perşembe ve Cuma günleri olmak üzere haftada dört gün 09.40-12.30 ve 13.40-16.30 saatleri arasında yüz yüze sürdürülecektir.",
@@ -2916,7 +2963,7 @@
     {
         "entity": "Hareket Analizi ve Podiatri Uygulama ve Araştırma Merkezi (HAPUAM)",
         "url": "https://hapuam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:53.739546",
+        "last_updated": "2026-12-28T18:51:39.732214",
         "items": [
             {
                 "title": "8 Ekim Dünya Podiatri Günü: Ayak Değerlendirmesi ve Ayak Sağlığı Bilgilendirme Etkinliği",
@@ -2939,7 +2986,7 @@
     {
         "entity": "1. OSB Meslek Yüksekokulu",
         "url": "https://hacettepeaso.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.169580",
+        "last_updated": "2026-12-28T18:51:42.119103",
         "items": [
             {
                 "title": "DERSLER HAKKINDA DUYURU",
@@ -2986,7 +3033,7 @@
     {
         "entity": "Nüfus Etütleri Enstitüsü",
         "url": "https://hips.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.029025",
+        "last_updated": "2026-12-28T18:51:42.365723",
         "items": [
             {
                 "title": "Türkiye Altıncı Nüfusbilim Konferansı, 1–2 Haziran 2027 tarihlerinde gerçekleştirilecektir.",
@@ -3033,7 +3080,7 @@
     {
         "entity": "Hemşirelik Fakültesi",
         "url": "https://hemsirelik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.820301",
+        "last_updated": "2026-12-28T18:51:41.016945",
         "items": [
             {
                 "title": "Sevgili Öğrenciler, 2026-2027 Eğitim-Öğretim Yılı H-HEMDER Güz ve Bahar Dönemi burs başvurusu değerlendirme sonuçları için tıklayınız.",
@@ -3080,7 +3127,7 @@
     {
         "entity": "Heykel Bölümü",
         "url": "https://heykel.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.744474",
+        "last_updated": "2026-12-28T18:51:40.822905",
         "items": [
             {
                 "title": "SANAT KONUŞMALARI-1:\r\n\"Sanatçı Olarak Var Olma Stratejileri\"",
@@ -3127,7 +3174,7 @@
     {
         "entity": "Tarih Bölümü",
         "url": "https://history.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.268723",
+        "last_updated": "2026-12-28T18:51:40.959478",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Genel Sınav Programı",
@@ -3174,7 +3221,7 @@
     {
         "entity": "Okul Sosyal Hizmeti Uygulama ve Araştırma Merkezi (HOSMER)",
         "url": "https://hosmer.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.011996",
+        "last_updated": "2026-12-28T18:51:43.605489",
         "items": [
             {
                 "title": "\"Unutmayalım ki önlemek, müdahaleden daha güçlüdür\" başlıklı Hürriyet Gazetesi haberi hakkında",
@@ -3221,7 +3268,7 @@
     {
         "entity": "Histoloji ve Embriyoloji Anabilim Dalı",
         "url": "https://histoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:56.363089",
+        "last_updated": "2026-12-28T18:51:41.282627",
         "items": [
             {
                 "title": "Üniversitemize yeni nesil Geçirimli Elektron Mikroskobu kazandırıldı",
@@ -3252,7 +3299,7 @@
     {
         "entity": "Doğal Afet Yönetim Merkezi (HUDAM)",
         "url": "https://hudam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:55.902191",
+        "last_updated": "2026-12-28T18:51:39.826165",
         "items": [
             {
                 "title": "DAUM AFET SÖYLEŞİLERİ-1",
@@ -3299,7 +3346,7 @@
     {
         "entity": "HÜDHAM (Hacettepe Üniversitesi Deney Hayvanları Araştırma Merkezi)",
         "url": "https://hudham.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.218773",
+        "last_updated": "2026-12-28T18:51:42.759352",
         "items": [
             {
                 "title": "HÜDHAM 2026 yılı fiyatları güncellendi!",
@@ -3346,8 +3393,16 @@
     {
         "entity": "Hukuk Fakültesi",
         "url": "https://hukukfakultesi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.192115",
+        "last_updated": "2026-12-28T18:51:43.972225",
         "items": [
+            {
+                "title": "2026-2027 Öğretim Yılı Güz Dönemi Ek Sınav Programı",
+                "link": "https://hukukfakultesi.hacettepe.edu.tr/tr/<img_src=fshacettepeedutrhukuk-1868",
+                "date": "28.12.2026 00:00",
+                "source": "Hukuk Fakültesi",
+                "entity": "Hukuk Fakültesi",
+                "description": "Değerli Öğrencilerimiz, Ek Sınav programında herhangi bir nedenle değişiklik yapılması ihtimaline karşılık, duyuruyu sürekli takip etmenizi önemle rica ederiz. * Öğrenci Listesi * 1. Hafta Sınav Programı * 2. Hafta Sınav Programı"
+            },
             {
                 "title": "2026-2027 Öğretim Yılı Güz Dönemi Genel Sınav Programı (Güncellendi. 25.12.2026 11:55)",
                 "link": "https://hukukfakultesi.hacettepe.edu.tr/tr/<img_src=fshacettepeedutrhukuk-1866",
@@ -3379,21 +3434,13 @@
                 "source": "Hukuk Fakültesi",
                 "entity": "Hukuk Fakültesi",
                 "description": "Değerli Öğrencilerimiz, Mazeret Sınavı programında herhangi bir nedenle değişiklik yapılması ihtimaline karşılık, duyuruyu sürekli takip etmenizi önemle rica ederiz. * Sınav Programı"
-            },
-            {
-                "title": "Hacettepe Hukuk Fakültesi Dergisi'nde Eylül ayında 20 yeni makale yayımlandı.",
-                "link": "https://fs.hacettepe.edu.tr/hukuk/dosyalar/Hukuk_Dergi_2026-2027-2028/Hukuk%20Fak%C3%BCltesi%20Dergisi%20Eyl%C3%BCl-20.11.2026.pdf",
-                "date": "24.11.2026 00:00",
-                "source": "Hukuk Fakültesi",
-                "entity": "Hukuk Fakültesi",
-                "description": null
             }
         ]
     },
     {
         "entity": "Sepsis Çalışmaları Araştırma ve Uygulama Merkezi (HÜSEP)",
         "url": "https://husep.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:57.920435",
+        "last_updated": "2026-12-28T18:51:41.779639",
         "items": [
             {
                 "title": "Akut Dahiliye ve Dahiliye Yoğun Bakım Platformu (ADYOB) ve HUSEP Webinarı",
@@ -3440,7 +3487,7 @@
     {
         "entity": "Stratejik Araştırmalar Merkezi (HÜSAM)",
         "url": "https://husam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:57.849496",
+        "last_updated": "2026-12-28T18:51:41.201216",
         "items": [
             {
                 "title": "29.02.2024 - \"Hocalı Katliamı Anısına: Dünü, Bugünü ve Yarınıyla Karabağ\" Paneli",
@@ -3463,7 +3510,7 @@
     {
         "entity": "Uzaktan Eğitim Uygulama ve Araştırma Merkezi (HUZEM)",
         "url": "https://huzem.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.465063",
+        "last_updated": "2026-12-28T18:51:45.779917",
         "items": [
             {
                 "title": "2025 - 2026 Güz Dönemi Hakkında Üniversitemiz lisans/lisansüstü öğrenci otomasyon sisteminden \r\n\t\t\t\t...",
@@ -3510,7 +3557,7 @@
     {
         "entity": "İç Mimarlık ve Çevre Tasarımı Bölümü",
         "url": "https://ict.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.484809",
+        "last_updated": "2026-12-28T18:51:43.261507",
         "items": [
             {
                 "title": "24. İç Mimarlık Bölüm Başkanları Toplantısı - Çalıştay ve Sonuç Raporları",
@@ -3557,7 +3604,7 @@
     {
         "entity": "İngiliz Dilbilimi Bölümü",
         "url": "https://idb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.999434",
+        "last_updated": "2026-12-28T18:51:42.353750",
         "items": [
             {
                 "title": "İngiliz Dilbilimi Bölümü 2026-2027 Güz Yarıyılı F1 Listesi",
@@ -3604,7 +3651,7 @@
     {
         "entity": "İlköğretim Matematik Öğretmenliği Programı",
         "url": "https://imo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:01.441716",
+        "last_updated": "2026-12-28T18:51:45.188908",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Dönem Sonu Sınav Tarihleri",
@@ -3651,8 +3698,16 @@
     {
         "entity": "Department of Industrial Engineering",
         "url": "https://ie.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:57.775173",
+        "last_updated": "2026-12-28T18:51:42.401226",
         "items": [
+            {
+                "title": "Students who will have an internship are required to fill out the Annex-2 form survey in the previou...",
+                "link": "https://forms.gle/tDSquZjZvsX8E24v7",
+                "date": "28.12.2026 00:00",
+                "source": "Department of Industrial Engineering",
+                "entity": "Department of Industrial Engineering",
+                "description": "JavaScript isn't enabled in your browser, so this file can't be opened. Enable and reload. EK-2 STAJYER ÖĞRENCİ BİLGİLERİ FORMU 2026 Yaz Stajı yapacak öğrencilerin bu formu doldurması gerekmektedir. Sign in to Google to save your progress. Learn more * Indicates required question Öğrenci No * Your answer Bölümü * Your answer Adı * Your answer Soyadı * Your answer T.C. Kimlik No Your answer GSS Durumu ( Sağlık güvencesi varsa \"1\", yoksa \"6\" yazılmalıdır.) * 1 2 Staj Başlama Tarihi * MM / DD / YYY"
+            },
             {
                 "title": "2026-2027 Fall MUY Exam Schedule (Last Update: 25.12.2026 15:45)",
                 "link": "https://ie.hacettepe.edu.tr/docs/ders-sinav-program-duyuru/MUY_final.pdf",
@@ -3684,21 +3739,13 @@
                 "source": "Department of Industrial Engineering",
                 "entity": "Department of Industrial Engineering",
                 "description": null
-            },
-            {
-                "title": "Our department takes part in an Erasmus+ Blended Intensive Programme (BIP) for the first time: \"Simulation Meets Optimization\", hosted by TH Nürnberg in 2026. Ten of our undergraduate students take part. Click for details.",
-                "link": "https://ie.hacettepe.edu.tr/index.php?lang=en&id=bip",
-                "date": "13.10.2026 00:00",
-                "source": "Department of Industrial Engineering",
-                "entity": "Department of Industrial Engineering",
-                "description": "Erasmus+ Blended Intensive Programme (BIP) Simulation Meets Optimization Data-Informed Decision Support in Production and Service Systems Four universities, four countries, a four-year joint programme. The Department of Industrial Engineering at Hacettepe University takes part in a BIP as a partner for the first time. What is a BIP? An Erasmus+ Blended Intensive Programme (BIP) is a short international course run jointly by universities from different countries. It combines online and on-site te"
             }
         ]
     },
     {
         "entity": "İktisadi ve İdari Bilimler Fakültesi",
         "url": "https://iibf.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:01.044049",
+        "last_updated": "2026-12-28T18:51:44.959465",
         "items": [
             {
                 "title": "YENİ! Öğrencilerin Sıkça Kullandıkları Dilekçelere İlişkin Başvuru Zamanları ve Dikkat Edilmesi Gereken Konular",
@@ -3745,7 +3792,7 @@
     {
         "entity": "International Relations and Protocols Office",
         "url": "https://int.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.563817",
+        "last_updated": "2026-12-28T18:51:44.684185",
         "items": [
             {
                 "title": "UNI101 Introduction to University Life Invitation - 2026",
@@ -3792,7 +3839,7 @@
     {
         "entity": "İdari İşler Daire Başkanlığı",
         "url": "https://imidb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.860901",
+        "last_updated": "2026-12-28T18:51:42.797595",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Atıkların Toplanması ve Satışı ile Taşınmaz Kiraya Verilmesi İşi.",
@@ -3839,7 +3886,7 @@
     {
         "entity": "International Students",
         "url": "https://internationalstudent.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.083643",
+        "last_updated": "2026-12-28T18:51:45.845962",
         "items": [
             {
                 "title": "In line with our internationalization goals, our International Student page is now live with a modern design.",
@@ -3886,8 +3933,16 @@
     {
         "entity": "Uluslararası İlişkiler Bölümü",
         "url": "https://ir.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.438314",
+        "last_updated": "2026-12-28T18:51:43.052959",
         "items": [
+            {
+                "title": "2026–2027 Güz Dönemi Ek Sınav Programı güncellenmiştir. Güncel program için tıklayınız.",
+                "link": "https://fs.hacettepe.edu.tr/uiliskiler/dosyalar/s%C4%B1nav%20programlar%C4%B1/Ek%20Sinav%20Programi%202026-2027%20Guz.pdf",
+                "date": "28.12.2026 00:00",
+                "source": "Uluslararası İlişkiler Bölümü",
+                "entity": "Uluslararası İlişkiler Bölümü",
+                "description": null
+            },
             {
                 "title": "2026–2027 Güz Dönemi Ek Sınav Programı için tıklayınız.",
                 "link": "https://fs.hacettepe.edu.tr/uiliskiler/dosyalar/s%C4%B1nav%20programlar%C4%B1/Ek%20Sinav%20Programi%202026-2027%20Guz%20son.pdf",
@@ -3919,21 +3974,13 @@
                 "source": "Uluslararası İlişkiler Bölümü",
                 "entity": "Uluslararası İlişkiler Bölümü",
                 "description": "ÜNİ 101 Üniversite Yaşamına Giriş dersini daha önce almamış veya alıp başarısız olmuş ve telafi programına katılması gereken öğrenciler için 21–30 Aralık 2026 tarihleri arasında çevrim içi telafi programı gerçekleştirilecektir. İlgili öğrencilerin mezuniyet süreçlerinde sorun yaşamamaları için belirtilen tarihler arasında telafi programına katılmaları gerekmektedir. Telafi programına erişmek için tıklayınız."
-            },
-            {
-                "title": "INR339 – International Organizations in Theory and Practice Dersi Mazeret Sınavı Duyurusu için tıklayınız.",
-                "link": "https://ir.hacettepe.edu.tr/tr/inr339_–_international_organiz-1400",
-                "date": "08.12.2026 00:00",
-                "source": "Uluslararası İlişkiler Bölümü",
-                "entity": "Uluslararası İlişkiler Bölümü",
-                "description": "INR339 – International Organizations in Theory and Practice dersinin mazeret sınavı, 18 Aralık 2026 Cuma günü saat 13.40’ta Dekanlık Seminer Salonu 1’de gerçekleştirilecektir. İlgili öğrencilerimize duyurulur."
             }
         ]
     },
     {
         "entity": "İş Sağlığı ve Güvenliği Koordinatörlüğü",
         "url": "https://isgb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.461561",
+        "last_updated": "2026-12-28T18:51:43.963726",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi İlkyardımcı Eğitim Programı",
@@ -3964,8 +4011,16 @@
     {
         "entity": "İşletme Bölümü",
         "url": "https://isletme.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.729852",
+        "last_updated": "2026-12-28T18:51:44.894124",
         "items": [
+            {
+                "title": "Devamsızlık Nedeniyle Final Sınavına Giremeyecek Öğrenciler",
+                "link": "https://isletme.hacettepe.edu.tr/tr/devamsizlik_nedeniyle_final_si-1548",
+                "date": "28.12.2026 00:00",
+                "source": "İşletme Bölümü",
+                "entity": "İşletme Bölümü",
+                "description": "Sınav Duyurusu / Exam Announcement Devamsızlık Nedeniyle Final Sınavına Giremeyecek Öğrenciler 2026-2027 Akademik Yılı Güz Dönemi Değerli Öğrencilerimiz, Aşağıda öğrenci numaraları yer alan öğrenciler, belirtilen derslerden devamsızlık nedeniyle kaldıkları için bu derslerin final sınavına girme hakları bulunmamaktadır. Dear Students, the students whose ID numbers are listed below have failed the indicated courses due to absenteeism and are not eligible to take the final exams of these courses. Ö"
+            },
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş Dersi Online Telafi Programı",
                 "link": "https://isletme.hacettepe.edu.tr/tr/uni_101_universite_yasamina_gi-1540",
@@ -3997,21 +4052,13 @@
                 "source": "İşletme Bölümü",
                 "entity": "İşletme Bölümü",
                 "description": "Important Announcement Attention: Students Enrolled in the Internship Course Internship report and evaluation form submission · Deadline: January 5, 2027 For Students enrolled in the Internship course Deadline January 5, 2027 Tuesday Platform HUZEM Documents Internship Report Internship Performance Evaluation Form General Information Dear Students, Students enrolled in the internship course must submit their internship reports and internship performance evaluation forms via HUZEM by January 5, 2"
-            },
-            {
-                "title": "Biyolojik Tehlike: E-Atık Dönüşüm ve Farkındalık Hareketi",
-                "link": "https://isletme.hacettepe.edu.tr/tr/biyolojik_tehlike_eatik_donusu-1530",
-                "date": "02.12.2026 00:00",
-                "source": "İşletme Bölümü",
-                "entity": "İşletme Bölümü",
-                "description": "Etkinlik Duyurusu Biyolojik Tehlike: E-Atık Dönüşüm ve Farkındalık Hareketi 9 Aralık 2026 Çarşamba · 14.00 · Mimarlık Fakültesi Konferans Salonu Tarih ve Saat 9 Aralık 2026 Çarşamba 14.00 Yer Mimarlık Fakültesi Konferans Salonu Konuşmacı Murat Tuncar Genel Bilgilendirme Değerli Öğrencilerimiz, Hacettepe Üniversitesi Sürdürülebilir Yerleşkeler Koordinatörlüğü’nün “Biyolojik Tehlike: E-Atık Dönüşüm ve Farkındalık Hareketi (Toksik Etki mi, Sıfır Atık Gelecek mi?)” etkinliği, 9 Aralık 2026 Çarşamba "
             }
         ]
     },
     {
         "entity": "Koruma ve Güvenlik Müdürlüğü",
         "url": "https://korumaguvenlik.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.448920",
+        "last_updated": "2026-12-28T18:51:43.347523",
         "items": [
             {
                 "title": "2026-2027 EĞİTİM ÖĞRETİM DÖNEMİ TAŞIT TANITIM PULU DUYURUSU",
@@ -4058,7 +4105,7 @@
     {
         "entity": "Kimya Eğitimi Ana Bilim Dalı",
         "url": "https://kimegi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.489124",
+        "last_updated": "2026-12-28T18:51:47.004978",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Kimya Eğitimi Anabilim Dalı Lisans Programı Vize ve Final tarihlerine ulaşmak için tıklayınız.",
@@ -4105,7 +4152,7 @@
     {
         "entity": "Kültür Merkezi",
         "url": "https://kulturmerkezi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.308295",
+        "last_updated": "2026-12-28T18:51:42.674091",
         "items": [
             {
                 "title": "Hacettepe Sağlık Zirvesi 7-8 Mart 2025 M Salonu",
@@ -4120,7 +4167,7 @@
     {
         "entity": "Kütüphane",
         "url": "https://library.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:57.840936",
+        "last_updated": "2026-12-28T18:51:42.031105",
         "items": [
             {
                 "title": "SPORTDiscus Veritabanı 15.12.2026 - 15.01.2027 Tarihleri Arasında Deneme Erişimine Açılmıştır.",
@@ -4167,7 +4214,7 @@
     {
         "entity": "Kalite ve Uygunluk Değerlendirme Mühendisliği",
         "url": "https://kudem.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.073174",
+        "last_updated": "2026-12-28T18:51:42.698009",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Kalite ve Uygunluk Değerlendirme Mühendisliği sınav programı. Son güncelleme (25.12.2026)",
@@ -4214,8 +4261,16 @@
     {
         "entity": "Maliye Bölümü",
         "url": "https://maliye.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.160760",
+        "last_updated": "2026-12-28T18:51:42.745290",
         "items": [
+            {
+                "title": "Yeni!2026-2027 Güz Dönemi Lisans Final Sınav Programı! ( Son Güncelleme: 28.12.2026)",
+                "link": "https://fs.hacettepe.edu.tr/maliye/26-27%20duyurular%20(m)/final_lisans_ilan%20(2).pdf",
+                "date": "28.12.2026 00:00",
+                "source": "Maliye Bölümü",
+                "entity": "Maliye Bölümü",
+                "description": null
+            },
             {
                 "title": "Normal öğrenim süresi içinde olan öğrencilerin dilekçe başvurularında dikkat etmesi gereken konular ve şemalar için tıklayınız.",
                 "link": "https://fs.hacettepe.edu.tr/maliye/26-27%20duyurular%20(m)/Dilek%C3%A7e%20Ba%C5%9Fvuru%20Zamanlar%C4%B1_Ek_Dilek%C3%A7e%20Ba%C5%9Fvuru%20Zamanlar%C4%B1%20Dikkat%20Edilmesi%20Gereken%20Konular%20ve%20%C5%9Eema.pdf",
@@ -4247,29 +4302,29 @@
                 "source": "Maliye Bölümü",
                 "entity": "Maliye Bölümü",
                 "description": null
-            },
-            {
-                "title": "Yeni! 2026-2027 Güz Dönemi Lisansüstü Final Sınav Programı!",
-                "link": "https://fs.hacettepe.edu.tr/maliye/26-27%20duyurular%20(m)/final_l.ustu._ilan.pdf",
-                "date": "21.12.2026 00:00",
-                "source": "Maliye Bölümü",
-                "entity": "Maliye Bölümü",
-                "description": null
             }
         ]
     },
     {
         "entity": "Maden Mühendisliği Bölümü",
         "url": "https://maden.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.635957",
+        "last_updated": "2026-12-28T18:51:45.840902",
         "items": [
             {
-                "title": "HACETTEPE ÜNİVERSİTESİ ÖĞRENCİ ÇALIŞTAYI: “Sondajdan Rapora Uluslararası Standartlarda Maden Kaynak ve Rezerv Raporlamasına Profesyonel Bakış” Hacettepe Üniversitesi, Beytepe Kampüsü, Mehmet Yüksel Salonu (Hukuk Fakültesi) 23 Aralık 2026 Çarşamba, saat: 09.00–14.00.",
-                "link": "https://fs.hacettepe.edu.tr/maden/dosyalar/duyurular/2627G/sondajdan-rapora.pdf",
-                "date": "23.12.2026 00:00",
+                "title": "Devamsızlıkları nedeniyle Müh 401-02 ÇOK DİSİPLİNLİ PROJE ÇALIŞMASI dersinin genel ve bütünleme sınavlarına giremeyecek öğrencilere ait öğrenci numaraları ektedir.",
+                "link": "https://maden.hacettepe.edu.tr/tr/devamsizliklari_nedeniyle_muh_-1120",
+                "date": "28.12.2026 00:00",
                 "source": "Maden Mühendisliği Bölümü",
                 "entity": "Maden Mühendisliği Bölümü",
-                "description": null
+                "description": "HACETTEPE ÜNİVERSİTESİ Maden Mühendisliği Bölümü TR EN Kalite Güvencesi Ana Sayfa Öğretim Lisans Ders Programı Lisans Sınav Programı Öğretim Programları - Ders İçerikleri Değişim Programı Staj Öğrenci Ders Kayıt Kılavuzu Yararlı Belgeler Mevzuat Atatürk'ün Gençliğe Hitabesi Araştırma Projeler Bölüm Laboratuvarları Bölüm Araştırma Öncelik Alanları Personel Öğretim Üyeleri/Görevlileri Araştırma Görevlileri İdari Hakkında Tanıtım Yönetim Misyon ve Vizyon Program Çıktıları Maden İşletmesi Anabilim D"
+            },
+            {
+                "title": "Devamsızlıkları nedeniyle Mad 215-01 MÜHENDİSLİK TERMODİNAMİĞİ dersinin genel ve bütünleme sınavlarına giremeyecek öğrencilere ait öğrenci numaraları ektedir.",
+                "link": "https://maden.hacettepe.edu.tr/tr/devamsizliklari_nedeniyle_mad_-1122",
+                "date": "28.12.2026 00:00",
+                "source": "Maden Mühendisliği Bölümü",
+                "entity": "Maden Mühendisliği Bölümü",
+                "description": "HACETTEPE ÜNİVERSİTESİ Maden Mühendisliği Bölümü TR EN Kalite Güvencesi Ana Sayfa Öğretim Lisans Ders Programı Lisans Sınav Programı Öğretim Programları - Ders İçerikleri Değişim Programı Staj Öğrenci Ders Kayıt Kılavuzu Yararlı Belgeler Mevzuat Atatürk'ün Gençliğe Hitabesi Araştırma Projeler Bölüm Laboratuvarları Bölüm Araştırma Öncelik Alanları Personel Öğretim Üyeleri/Görevlileri Araştırma Görevlileri İdari Hakkında Tanıtım Yönetim Misyon ve Vizyon Program Çıktıları Maden İşletmesi Anabilim D"
             },
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş Dersi Telafisi Hk.",
@@ -4294,21 +4349,13 @@
                 "source": "Maden Mühendisliği Bölümü",
                 "entity": "Maden Mühendisliği Bölümü",
                 "description": "TKD 103, TKD 105 ve TKD 107 sınavı Tarih: 12 Ocak Salı saat: 13.00-13.50 TKD 104 ve TKD 100 sınavı Tarih: 12 Ocak Salı saat: 14.00-14.50"
-            },
-            {
-                "title": "2026-2027 Akademik Yılı Erasmus+ Seçim Takvimi",
-                "link": "https://fs.hacettepe.edu.tr/maden/dosyalar/duyurular/2526B/2627-Erasmus-Secim-Takvimi.pdf",
-                "date": "04.08.2026 00:00",
-                "source": "Maden Mühendisliği Bölümü",
-                "entity": "Maden Mühendisliği Bölümü",
-                "description": null
             }
         ]
     },
     {
         "entity": "Müzik ve Bale Ortaokulu",
         "url": "https://mbo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.441840",
+        "last_updated": "2026-12-28T18:51:45.619885",
         "items": [
             {
                 "title": "Yazar Miyase Sertbarut Okulumuz Öğrencileri ile Buluştu (1 Aralık 2026)",
@@ -4355,7 +4402,7 @@
     {
         "entity": "Tıp Fakültesi Tıp-Bilim Doktoru Bütünleşik Programı (TBDr)",
         "url": "https://mdphd.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:58.291586",
+        "last_updated": "2026-12-28T18:51:42.336112",
         "items": [
             {
                 "title": "25.10.2026 tarihinde yenilenen H.Ü Lisansüstü Eğitim-Öğretim Yönetmeliği'ne ulaşmak için tıklayınız.",
@@ -4402,7 +4449,7 @@
     {
         "entity": "Tıp Eğitimi ve Bilişimi Ana Bilim Dalı",
         "url": "https://medinfo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:14:59.172843",
+        "last_updated": "2026-12-28T18:51:43.326727",
         "items": [
             {
                 "title": "Tıp Fakültesi krokisi için tıklayınız.",
@@ -4441,7 +4488,7 @@
     {
         "entity": "Department of Mechanical Engineering",
         "url": "https://me.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.924968",
+        "last_updated": "2026-12-28T18:51:45.731285",
         "items": [
             {
                 "title": "Schedule last updated on08.12.26 (MMÜ710)— please check regularly.2026-2027 Fall Midterm Schedules for undergraduate and graduate students have been released.",
@@ -4488,7 +4535,7 @@
     {
         "entity": "Matematik ve Fen Bilimleri Eğitimi Bölümü",
         "url": "https://mfb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.180935",
+        "last_updated": "2026-12-28T18:51:44.164491",
         "items": [
             {
                 "title": "Times Higher Education World University Rankings Sıralama Kuruluşunun Education Studies Kategorisine İlişkin Başarı Sıralaması Hk.",
@@ -4511,7 +4558,7 @@
     {
         "entity": "Mezunlarla İletişim Koordinatörlüğü",
         "url": "https://mezunkoor.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.637511",
+        "last_updated": "2026-12-28T18:51:46.639739",
         "items": [
             {
                 "title": "Üniversitemiz tarafından düzenlenen “İyiliğe Vefa Töreni” 17 Şubat’ta Sıhhiye Yerleşkesi Kültür Merkezi M Salonu’nda düzenlendi.",
@@ -4550,7 +4597,7 @@
     {
         "entity": "Faculty of Architecture",
         "url": "https://mimarlikfakultesi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.614861",
+        "last_updated": "2026-12-28T18:51:46.157543",
         "items": [
             {
                 "title": "Visit to Hacettepe Art Museum as Part of the Aesthetics and Architecture Course",
@@ -4597,7 +4644,7 @@
     {
         "entity": "Ankara Devlet Konservatuvarı Müzik ve Sahne Sanatları Lisesi",
         "url": "https://mssl.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.107288",
+        "last_updated": "2026-12-28T18:51:46.323893",
         "items": [
             {
                 "title": "Yedigöller Gezisi (23 Ekim 2026)",
@@ -4644,7 +4691,7 @@
     {
         "entity": "Mütercim ve Tercümanlık Bölümü",
         "url": "https://mtb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.373586",
+        "last_updated": "2026-12-28T18:51:46.678155",
         "items": [
             {
                 "title": "ÜNİ101 Telafi Programı Hk.",
@@ -4691,7 +4738,7 @@
     {
         "entity": "Mühendislik Fakültesi",
         "url": "https://muhfak.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.387401",
+        "last_updated": "2026-12-28T18:51:45.961193",
         "items": [
             {
                 "title": "Kep, Cübbe ve Şal Dağıtımı",
@@ -4738,7 +4785,7 @@
     {
         "entity": "Nükleer Bilimler ve Mühendisliği Enstitüsü",
         "url": "https://nbe.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:05.702398",
+        "last_updated": "2026-12-28T18:51:48.285312",
         "items": [
             {
                 "title": "NBE Semineri #27 — \"Metropol ölçekli bir üçgen kuantum ağda sertifikalandırılabilir girdisiz kuantum rastgelelik\" 24 Aralık 2026 Perşembe, saat 14.00'da Cenevre Üniversitesinden Bora Ulu konuğumuz olacak.",
@@ -4778,14 +4825,14 @@
                 "date": "15.10.2026 00:00",
                 "source": "Nükleer Bilimler ve Mühendisliği Enstitüsü",
                 "entity": "Nükleer Bilimler ve Mühendisliği Enstitüsü",
-                "description": "Ozan ARI’s Post Feed post 🎗️ New International Research Project Alert I am pleased to announce that our research project, “AI-Driven Real-Time Threat Assessment Framework for Entanglement-Based Quantum Key Distribution Systems,” has been awarded funding by the Qatar Research, Development and Innovation (QRDI) Council under the Future Communications Call (FCC01). The project aims to advance the security of entanglement-based Quantum Key Distribution (QKD) systems by developing an AI-driven framew"
+                "description": "Zeki C. Seskir 8mo Edited Report this post It has been five years since we had our first World Quantum Day in 2021. I still remember that day in 2021, calling Ahmet Çevik to ask him \"we always say there are infinitely many worlds in MWI, but what would be different if we have countably infinite MWs versus uncountably infinitely many?\" which led to the publication of this piece (which I am still rather proud of even though it received zero citations and other than a few people, no one even knows "
             }
         ]
     },
     {
         "entity": "Nörolojik Bilimler ve Psikiyatri Enstitüsü",
         "url": "https://norbil.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.604327",
+        "last_updated": "2026-12-28T18:51:46.540832",
         "items": [
             {
                 "title": "PROF. DR. TUNÇALP ÖZGEN NÖROBİLİM DOKTORA BAŞARI ÖDÜLÜ",
@@ -4832,7 +4879,7 @@
     {
         "entity": "Nükleer Enerji Mühendisliği Bölümü",
         "url": "https://nuke.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:01.364229",
+        "last_updated": "2026-12-28T18:51:45.158372",
         "items": [
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş dersini almakla yükümlü olan ancak hiç almamış veya alıp başarısız...",
@@ -4844,7 +4891,7 @@
             },
             {
                 "title": "2026- 2027 Öğretim Yılı Güz dönemi final sınavları programı ektedir.",
-                "link": "https://fs.hacettepe.edu.tr/nuke/documents/Fall2026/FinalExam.pdf",
+                "link": "https://fs.hacettepe.edu.tr/nuke/documents/Fall2026/FinalExamFall2026.pdf",
                 "date": "18.12.2026 00:00",
                 "source": "Nükleer Enerji Mühendisliği Bölümü",
                 "entity": "Nükleer Enerji Mühendisliği Bölümü",
@@ -4879,7 +4926,7 @@
     {
         "entity": "Nanoteknoloji ve Nanotıp Anabilim Dalı",
         "url": "https://nanott.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.393587",
+        "last_updated": "2026-12-28T18:51:46.775159",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Ders Programı",
@@ -4926,7 +4973,7 @@
     {
         "entity": "Öğrenci İşleri Daire Başkanlığı (OİDB)",
         "url": "https://oidb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:06.268747",
+        "last_updated": "2026-12-28T18:51:47.884224",
         "items": [
             {
                 "title": "ÜNİ 101 Üniversite Yaşamına Giriş-Telafi Programı Hk.",
@@ -4973,7 +5020,7 @@
     {
         "entity": "Okul Öncesi Eğitimi Anabilim Dalı",
         "url": "https://okuloncesi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.798621",
+        "last_updated": "2026-12-28T18:51:47.148337",
         "items": [
             {
                 "title": "OOE407 Öğretmenlik Uygulaması I Ders Yönergesi Hk.",
@@ -5020,7 +5067,7 @@
     {
         "entity": "Kanser Enstitüsü",
         "url": "https://onkoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.035381",
+        "last_updated": "2026-12-28T18:51:43.728016",
         "items": [
             {
                 "title": "19. HACETTEPE ONKOLOJİ SEMPOZYUMU PROGRAMI",
@@ -5067,7 +5114,7 @@
     {
         "entity": "Otizm Spektrum Bozukluğu Eğitimi Anabilim Dalı",
         "url": "https://otizm.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:01.197518",
+        "last_updated": "2026-12-28T18:51:45.167176",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Vize Programı",
@@ -5114,7 +5161,7 @@
     {
         "entity": "Özel Eğitim Bölümü",
         "url": "https://ozelegitim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.886040",
+        "last_updated": "2026-12-28T18:51:44.484616",
         "items": [
             {
                 "title": "Özel Eğitim Bölümü Final Programı",
@@ -5161,7 +5208,7 @@
     {
         "entity": "Özel Yetenekliler Eğitimi Ana Bilim Dalı",
         "url": "https://ozelyetenekliler.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:00.208090",
+        "last_updated": "2026-12-28T18:51:44.735898",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Özel Yetenekliler Eğitimi Lisansüstü Vize Programı",
@@ -5184,7 +5231,7 @@
     {
         "entity": "Kök Hücre Araştırma ve Uygulama Merkezi (PEDi-STEM)",
         "url": "https://pedistem.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:01.147305",
+        "last_updated": "2026-12-28T18:51:44.723258",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Kök Hücre Araştırma ve Uygulama Merkezi’ne (PEDi-STEM) Hoş Geldiniz",
@@ -5199,7 +5246,7 @@
     {
         "entity": "Rehberlik ve Psikolojik Danışmanlık Anabilim Dalı",
         "url": "https://pdr.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:04.326762",
+        "last_updated": "2026-12-28T18:51:47.580854",
         "items": [
             {
                 "title": "2026-2027 Eğitim ve Öğretim Yılı PDR Ana Bilim Dalı Güz Dönemi final sınav programı için tıklayınız. (Bu belgeyi daima çevrimiçi olarak kullanınız.)",
@@ -5246,7 +5293,7 @@
     {
         "entity": "Proje Destek Ofisi",
         "url": "https://pdo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.628730",
+        "last_updated": "2026-12-28T18:51:46.790227",
         "items": [
             {
                 "title": "Yaşam Bilimleri Alanındaki Araştırmacılar İçin EMBO Destek Programları",
@@ -5285,7 +5332,7 @@
     {
         "entity": "Psikoloji Bölümü",
         "url": "https://psikoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:04.787031",
+        "last_updated": "2026-12-28T18:51:47.822769",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Genel Sınav Programı",
@@ -5332,7 +5379,7 @@
     {
         "entity": "Rekreasyon Bölümü",
         "url": "https://rekreasyon.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:06.103902",
+        "last_updated": "2026-12-28T18:51:48.410608",
         "items": [
             {
                 "title": "3. Hacettepe Dünya Yürüyüş Günü Sempozyumu ve Yeşil Vadi Yürüyüşü.",
@@ -5379,7 +5426,7 @@
     {
         "entity": "Güzel Sanatlar Fakültesi Resim Bölümü",
         "url": "https://resim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.874137",
+        "last_updated": "2026-12-28T18:51:46.862958",
         "items": [
             {
                 "title": "Atatürk İlkeleri ve İnkılap Tarihi dersi 2026-2027 Güz Yarıyılı  final sınavı tarihleri",
@@ -5426,7 +5473,7 @@
     {
         "entity": "Sağlık Bilimleri Enstitüsü",
         "url": "https://saglikbilimleri.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:05.209754",
+        "last_updated": "2026-12-28T18:51:47.727567",
         "items": [
             {
                 "title": "2026 Başarı Burs Programı (YÖK)",
@@ -5473,7 +5520,7 @@
     {
         "entity": "Sağlık Bilimleri Fakültesi",
         "url": "https://sbf.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:06.091566",
+        "last_updated": "2026-12-28T18:51:48.178688",
         "items": [
             {
                 "title": "Üniversitemiz Performans Analizi Sonuçlarımız Açıklandı",
@@ -5520,8 +5567,16 @@
     {
         "entity": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
         "url": "https://sbfodyoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.148255",
+        "last_updated": "2026-12-28T18:51:49.318986",
         "items": [
+            {
+                "title": "2026-2027 Güz Dönemi Final Sınav Takvimi",
+                "link": "https://sbfodyoloji.hacettepe.edu.tr/tr/20262027_guz_donemi_final_sina-162",
+                "date": "28.12.2026 00:00",
+                "source": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
+                "entity": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
+                "description": "Dersin Kodu -Adı Final Tarihi FİZ 133 Fizik 6 Ocak 2027 09:40-12:00 Yeni Derslik 2- Soner Özkan Amfisi Evim 1 Amfisi ODP 107 Dil Gelişimi 4 Ocak 2027 09.30 Yeni Derslik 2 ANA 133 Genel Anatomi ve İşitme Konuşma Organları Anatomisi 4 Ocak 2027 Pazartesi 10:40-12:30 Yeni Derslik 2 – Erol Belgin Amfisi ODP 111 Odyolojik Terminoloji 7 Ocak 2027 Perşembe Yeni Derslik 2 14.30 TKD 103-34 Türk Dili I 5 Ocak 2027 Salı 14:40-15:20 Yeni Derslik 2 ODP 101 İşitme Bilimine Giriş 7 Ocak 2027 Perşembe Yeni Ders"
+            },
             {
                 "title": "2026- 2027 Güz Dönemi Sınav Takvimi",
                 "link": "https://sbfodyoloji.hacettepe.edu.tr/tr/2026_2027_guz_donemi_sinav_tak-160",
@@ -5553,21 +5608,13 @@
                 "source": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
                 "entity": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
                 "description": "Genel tanıtım etkinlikleri 1-2 Ağustos 2026 tarihlerinde Beytepe Yerleşkesi Tunçalp Özgen Kongre ve Kültür Merkezi‘nde gerçekleştirilecektir."
-            },
-            {
-                "title": "TKD Kodlu Derslerin Üç Ders Sınav Takvimi",
-                "link": "https://sbfodyoloji.hacettepe.edu.tr/tr/tkd_kodlu_derslerin_uc_ders_si-150",
-                "date": "05.07.2026 00:00",
-                "source": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
-                "entity": "Sağlık Bilimleri Fakültesi Odyoloji Bölümü",
-                "description": "Mezuniyetine en fazla üç dersi kalan öğrencilerin \"TKD 100, TKD 103, TKD 104, TKD 105 ve TKD 107 Kodlu Türk Dili\" derslerine ait üç ders sınavları, Türkçe ve Yabancı Dil Öğretimi Uygulama ve Araştırma Merkezi Müdürlüğünün dersliklerinde yapılacak olup, sınav takvimi aşağıda belitilmiştir. TKD 103, TKD 105, TKD 107 kodlu Türk Dili: 24 Temmuz 2026 Cuma saat: 13.00-13.50 TKD 104 ve TKD 100 kodlu Türk Dili : 24 Temmuz 2026 Cuma saat: 14:00-14:50"
             }
         ]
     },
     {
         "entity": "Sosyal Bilimler Meslek Yüksekokulu",
         "url": "https://sbmy.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.980728",
+        "last_updated": "2026-12-28T18:51:49.352749",
         "items": [
             {
                 "title": "2026-2027 Öğretim Yılı Güz Dönemi Genel Sınav Programı",
@@ -5614,7 +5661,7 @@
     {
         "entity": "Siyaset Bilimi ve Kamu Yönetimi Bölümü",
         "url": "https://sbky.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.159586",
+        "last_updated": "2026-12-28T18:51:46.008814",
         "items": [
             {
                 "title": "2026-2027 Fall Semester Final Examination Programme",
@@ -5661,7 +5708,7 @@
     {
         "entity": "Güzel Sanatlar Fakültesi Seramik ve Cam Bölümü",
         "url": "https://seramikvecam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.437937",
+        "last_updated": "2026-12-28T18:51:47.466605",
         "items": [
             {
                 "title": "23 Ekim- 06 Kasım 2026 Tarihlerinde Kore Kültür Merkezinde gerçekleştirilecek Uluslararası Macsabal Odun Pişirimi İpek Yolu Sempozyumu Koleksiyon Sergisine tüm Hacettepeliler davetlidir.",
@@ -5708,7 +5755,7 @@
     {
         "entity": "Seçmeli Dersler Koordinatörlüğü",
         "url": "https://secmeli.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.695168",
+        "last_updated": "2026-12-28T18:51:46.932356",
         "items": [
             {
                 "title": "2026-2027 ÖĞRETİM YILI BAHAR DÖNEMİ DERS VERME BAŞVURUSU",
@@ -5755,12 +5802,12 @@
     {
         "entity": "Sağlık Hizmetleri Meslek Yüksekokulu",
         "url": "https://shmyo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.406670",
+        "last_updated": "2026-12-28T18:51:46.686617",
         "items": [
             {
                 "title": "Güz Dönemi Sınav Duyuruları.",
                 "link": "https://shmyo.hacettepe.edu.tr/sinavlar.htm",
-                "date": "21.12.2026 00:00",
+                "date": "28.12.2026 00:00",
                 "source": "Sağlık Hizmetleri Meslek Yüksekokulu",
                 "entity": "Sağlık Hizmetleri Meslek Yüksekokulu",
                 "description": "Güz Dönemi Ek Sınav Tarihleri. Güz Dönemi Genel Sınav Tarihleri. Güz Dönemi Ara Sınav Tarihleri. Güz Dönemi Mazeret Sınav Tarihleri."
@@ -5778,7 +5825,7 @@
     {
         "entity": "Sınıf Eğitimi Anabilim Dalı",
         "url": "https://snf.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:02.727192",
+        "last_updated": "2026-12-28T18:51:46.335724",
         "items": [
             {
                 "title": "Sınıf Eğitimi Anabilim Dalı 2026 güz dönemi genel sınav programı",
@@ -5825,7 +5872,7 @@
     {
         "entity": "Sosyal Hizmet Bölümü",
         "url": "https://sh.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:05.189789",
+        "last_updated": "2026-12-28T18:51:47.855521",
         "items": [
             {
                 "title": "ÜNİ101 Üniversite Yaşamına Giriş dersini daha önce hiç almamış ya da alıp başarısız olmuş öğrencilerimizin dikkatine!",
@@ -5872,7 +5919,7 @@
     {
         "entity": "Sosyal Politika Araştırma ve Uygulama Merkezi",
         "url": "https://sosyalpolitika.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.359763",
+        "last_updated": "2026-12-28T18:51:49.106155",
         "items": [
             {
                 "title": "13 Mayıs 2026 Çarşamba günü saat 20.00’de çevrim içi gerçekleştirilecek, Prof. Dr. Reyhan Atasü-Topcuoğlu’nun konuşmacı olarak katılacağı “Sosyal Politika Perspektifinden Kadınların Adalete Erişimi: 70. Birleşmiş Milletler Kadının Statüsü Komisyonu Kararları” başlıklı konferansa tüm Hacettepeliler davetlidir.",
@@ -5919,7 +5966,7 @@
     {
         "entity": "Sağlık Yönetimi Bölümü",
         "url": "https://sid.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:05.760721",
+        "last_updated": "2026-12-28T18:51:47.970314",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Genel Sınav Programı",
@@ -5966,7 +6013,7 @@
     {
         "entity": "Spor Hekimliği Anabilim Dalı",
         "url": "https://sporhekimligi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:03.075801",
+        "last_updated": "2026-12-28T18:51:46.346008",
         "items": [
             {
                 "title": "Hacettepe Spor Hekimliği Günü",
@@ -5981,7 +6028,7 @@
     {
         "entity": "Sosyoloji Bölümü",
         "url": "https://sosyoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:04.005675",
+        "last_updated": "2026-12-28T18:51:47.235627",
         "items": [
             {
                 "title": "sinavkoordsosyoloji@gmail.com",
@@ -6028,7 +6075,7 @@
     {
         "entity": "Sosyal Bilimler Enstitüsü",
         "url": "https://sosyalbilimler.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.006755",
+        "last_updated": "2026-12-28T18:51:49.018656",
         "items": [
             {
                 "title": "2026-2027 Bahar Yarıyılı Başvurusu Aday Öğrenci Başvuru Bilgilendirmesi ve İstenilen Belgeler",
@@ -6075,8 +6122,16 @@
     {
         "entity": "Spor Dostu Kampüs Koordinatörlüğü",
         "url": "https://spordostu.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.179331",
+        "last_updated": "2026-12-28T18:51:49.063751",
         "items": [
+            {
+                "title": "Öğrencimiz Melisa Özdemir Avrupa Şampiyonu oldu",
+                "link": "https://spordostu.hacettepe.edu.tr/tr/ogrencimiz_melisa_ozdemir_avrupa_sampiyonu_oldu-238",
+                "date": "27.11.2026 00:00",
+                "source": "Spor Dostu Kampüs Koordinatörlüğü",
+                "entity": "Spor Dostu Kampüs Koordinatörlüğü",
+                "description": "19-22 Kasım 2026 tarihleri arasında Bolu’da düzenlenen İBU Kyodo Budokai Do Açık Avrupa Şampiyonası’nda mücadele veren Hacettepe Üniversitesi öğrencimiz Melisa Özdemir kumite kategorisinde Avrupa Şampiyonu, kata kategorisinde ise Avrupa İkincisi oldu. Öğrencimiz Melisa Özdemir'i, tüm milli takım sporcularını ve antrenörlerini başarılarından dolayı tebrik eder, başarılarının devamını dileriz."
+            },
             {
                 "title": "Hacettepe Üniversitesi Avrupa Üniversite Sporları Birliği (EUSA) ortak üyesi oldu",
                 "link": "https://spordostu.hacettepe.edu.tr/tr/hacettepe_universitesi_avrupa_universite_sporlari_birligi_eusa_o-237",
@@ -6108,21 +6163,13 @@
                 "source": "Spor Dostu Kampüs Koordinatörlüğü",
                 "entity": "Spor Dostu Kampüs Koordinatörlüğü",
                 "description": "Polonya’da 25 Nisan 2026 tarihinde düzenlenen IBU Kyodo Budokaido Dünya Şampiyonası’nda kumite kadınlar 60 kg kategorisinde mücadele veren Hacettepe Üniversitesi öğrencimiz Melisa Özdemir tüm rakiplerini yenerek Dünya Şampiyonu oldu. Öğrencimiz Melisa Özdemir'i, takım sıralamasında da en çok madalya alarak ilk sırada yer alan milli takım sporcularımızı ve antrenörlerini tebrik eder, başarılarının devamını dileriz."
-            },
-            {
-                "title": "Üniversitemizin \"Beslenme Dostu ve Fiziksel Aktiviteyi Destekleyen İş Yeri\" statüsü bir kez daha tescillendi",
-                "link": "https://spordostu.hacettepe.edu.tr/tr/universitemizin_quot;beslenme_dostu_ve_fiziksel_aktiviteyi_deste-235",
-                "date": "21.04.2026 00:00",
-                "source": "Spor Dostu Kampüs Koordinatörlüğü",
-                "entity": "Spor Dostu Kampüs Koordinatörlüğü",
-                "description": "Üniversitemizin Sıhhiye ve Beytepe kampüsleri, İl Sağlık Müdürlüğü tarafından yürütülen 'Beslenme Dostu ve Fiziksel Aktiviteyi Destekleyen İş Yeri Programı' kapsamında birinci yıl takip değerlendirmelerini başarıyla tamamladı. 13 Şubat ve 13 Nisan 2026 tarihlerinde gerçekleştirilen denetimler sonucunda; üniversitemizin sağlıklı beslenmeyi teşvik eden uygulamaları, çalışanlarına sunduğu fiziksel aktivite imkanları ve aktif yaşamı destekleyen kriterlere tam uyumu yerinde tespit edildi. Bu sonuçla,"
             }
         ]
     },
     {
         "entity": "Sağlık, Kültür ve Spor Daire Başkanlığı",
         "url": "https://sksdb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:11.611792",
+        "last_updated": "2026-12-28T18:51:53.100319",
         "items": [
             {
                 "title": "Hacettepe Atletik Spor Tesisi Hk. Duyuru",
@@ -6169,7 +6216,7 @@
     {
         "entity": "Spor ve Egzersiz Psikolojisi Anabilim Dalı",
         "url": "https://sporpsikolojisi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.380749",
+        "last_updated": "2026-12-28T18:51:49.344395",
         "items": [
             {
                 "title": "Canberk Özlü Doktora Tez Savunma Sınavını Başarıyla Tamamladı",
@@ -6216,7 +6263,7 @@
     {
         "entity": "İstatistik Bölümü",
         "url": "https://stat.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.387209",
+        "last_updated": "2026-12-28T18:51:49.781453",
         "items": [
             {
                 "title": "ÜNİ 101 Dersi Telafi Programı Hakkında",
@@ -6263,7 +6310,7 @@
     {
         "entity": "Kök Hücre Bilimleri Anabilim Dalı",
         "url": "https://stemcell.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.448375",
+        "last_updated": "2026-12-28T18:51:49.300522",
         "items": [
             {
                 "title": "23 Ekim 2026 tarihinde gerçekleştirilen “II. Yenilikçi Yaklaşımlarla Kök Hücre Teknolojileri” çalıştayı raporu",
@@ -6310,7 +6357,7 @@
     {
         "entity": "Sürdürülebilir Yerleşkeler Koordinatörlüğü",
         "url": "https://syk.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.992053",
+        "last_updated": "2026-12-28T18:51:49.562651",
         "items": [
             {
                 "title": "Üniversitemiz, UI GreenMetric 2026 Dünya Sıralamasında 244. Sırada Yer Aldı",
@@ -6357,7 +6404,7 @@
     {
         "entity": "Tahkim ve Arabuluculuk Merkezi (HÜTAM)",
         "url": "https://tahkim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:09.010334",
+        "last_updated": "2026-12-28T18:51:50.247327",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi Tahkim Uygulama ve Araştırma Merkezi tarafından düzenlenen \"Tahkimde Güncel Gelişmeler ve Uygulamalar Paneli\", 15 Aralık 2026 tarihinde akademi, yargı ve kamu kurumlarından değerli isimlerin katılımıyla gerçekleştirildi.",
@@ -6404,7 +6451,7 @@
     {
         "entity": "Temel Eğitim Bölümü",
         "url": "https://temelegitim.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.681767",
+        "last_updated": "2026-12-28T18:51:50.917639",
         "items": [
             {
                 "title": "Okul Öncesi Eğitimi",
@@ -6427,7 +6474,7 @@
     {
         "entity": "Sürdürülebilir Kalkınma Birimi",
         "url": "https://surdurulebilirkalkinma.hacettepe.edu.tr/tr",
-        "last_updated": "2026-12-27T15:15:08.311254",
+        "last_updated": "2026-12-28T18:51:50.034311",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi dünyada 121. sırada",
@@ -6474,7 +6521,7 @@
     {
         "entity": "Türk İşaret Dili Çalışmaları ve Uygulamaları Ana Bilim Dalı",
         "url": "https://tid.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:04.952180",
+        "last_updated": "2026-12-28T18:51:47.939707",
         "items": [
             {
                 "title": "AĞ SAYFAMIZA HOŞ GELDİNİZ",
@@ -6489,7 +6536,7 @@
     {
         "entity": "Tıbbi Biyoloji Anabilim Dalı",
         "url": "https://tibbibiyoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.370152",
+        "last_updated": "2026-12-28T18:51:49.849454",
         "items": [
             {
                 "title": "2025 Yaz Dönemi Staj Programı",
@@ -6528,8 +6575,16 @@
     {
         "entity": "Tıp Fakültesi",
         "url": "https://tip.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.140823",
+        "last_updated": "2026-12-28T18:51:49.924102",
         "items": [
+            {
+                "title": "Telefon Arızası",
+                "link": "https://tip.hacettepe.edu.tr/tr/telefon_arizasi-686",
+                "date": "28.12.2026 00:00",
+                "source": "Tıp Fakültesi",
+                "entity": "Tıp Fakültesi",
+                "description": "HACETTEPE ÜNİVERSİTESİ Tıp Fakültesi TR EN Anasayfa İletişim Formlar Kalite Güvencesi Ana Sayfa Fakülte Hakkında Tarihçe Fakülte Tanıtımı Misyon ve Vizyon Amaç ve Program Çıktıları Stratejik Plan Faaliyet Raporu Akademik Teşkilat Yönetim Dekan Dekan Yardımcıları Fakülte Sekreteri Fakülte Kurulu Fakülte Yönetim Kurulu Koordinatörler Kurulu Kurullar-Komisyonlar Bölüm ve Anabilim Dalı Başkanları Öğrenci Temsilcileri Ders Kurulu Başkanları Staj Yöneticileri Bölümler Personel Dekanlık Ofisi Etkinlikl"
+            },
             {
                 "title": "Mediverse Toplantıları-XIII",
                 "link": "https://tip.hacettepe.edu.tr/tr/mediverse_toplantilarixiii-684",
@@ -6561,21 +6616,13 @@
                 "source": "Tıp Fakültesi",
                 "entity": "Tıp Fakültesi",
                 "description": null
-            },
-            {
-                "title": "Hekimlik ve Sosyal Sorumluluk Programı",
-                "link": "https://tip.hacettepe.edu.tr/tr/<img_alt=_src=fshacettepeedutr-670",
-                "date": "09.11.2026 00:00",
-                "source": "Tıp Fakültesi",
-                "entity": "Tıp Fakültesi",
-                "description": "(Türkçe) öğrenci rehberi için tıklayınız. (Türkçe) öğrenci tanıtım sunumun için tıklayınız. (İngilizce) öğrenci rehberi için tıklayınız. (İngilizce) öğrenci tanıtım sunumu için tıklayınız. Sınıflara ilişkin görseller için tıklayınız. Sınıf Listesi için tıklayınız."
             }
         ]
     },
     {
         "entity": "TÖMER (Türkçe Öğretim Merkezi)",
         "url": "https://tomer.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:10.464203",
+        "last_updated": "2026-12-28T18:51:51.669941",
         "items": [
             {
                 "title": "B1 Ara Sınavı Tarihi",
@@ -6622,7 +6669,7 @@
     {
         "entity": "Ulaşım Hizmetleri Müdürlüğü",
         "url": "https://uhm.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:06.069864",
+        "last_updated": "2026-12-28T18:51:48.362376",
         "items": [
             {
                 "title": "Araç Talep Yönetim Yönetim Sistemimiz yayına alınmıştır",
@@ -6637,7 +6684,7 @@
     {
         "entity": "Türkiyat Araştırmaları Enstitüsü",
         "url": "https://turkiyat.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:04.726369",
+        "last_updated": "2026-12-28T18:51:47.842172",
         "items": [
             {
                 "title": "Enstitümüz Moğol Dili ve Kültürü Araştırmaları Anabilim Dalı tarafından 28 Aralık 2026 Pazartesi gün...",
@@ -6684,7 +6731,7 @@
     {
         "entity": "Türk Dili ve Edebiyatı Bölümü",
         "url": "https://turkoloji.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:06.123278",
+        "last_updated": "2026-12-28T18:51:48.639220",
         "items": [
             {
                 "title": "2026-2027 Güz dönemi final programı için tıklayınız.(25.12.2026 Güncellendi!)",
@@ -6731,7 +6778,7 @@
     {
         "entity": "Hacettepe Üniversitesi Hastaneleri",
         "url": "https://hastane.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:10.453583",
+        "last_updated": "2026-12-28T18:51:51.245454",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi 657 sayılı sözleşmeli personel alımı 14. yedek sonuçları",
@@ -6778,7 +6825,7 @@
     {
         "entity": "Yabancı Diller Yüksekokulu Yabancı Dil Kursları",
         "url": "https://ydkydyo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.877408",
+        "last_updated": "2026-12-28T18:51:49.788307",
         "items": [
             {
                 "title": "ŞUBAT 2027 DÖNEMİ YABANCI DİL KURS PROGRAMI DUYURUSU",
@@ -6786,7 +6833,7 @@
                 "date": "25.12.2026 00:00",
                 "source": "Yabancı Diller Yüksekokulu Yabancı Dil Kursları",
                 "entity": "Yabancı Diller Yüksekokulu Yabancı Dil Kursları",
-                "description": "Sayın Kursiyerler ve Kursiyer Adaylarımız, ŞUBAT 2027 DÖNEMİ KURSLARIMIZ 22 ŞUBAT - 14 MAYIS 2027 TARİHLERİ ARASINDA YÜRÜTÜLECEKTİR. ** Kurslar Koordinatörlüğü olarak KREDİ KARTI / BANKA KARTI İLE ONLİNE ÖDEME sistemine geçilmiştir. Kurs başvuruları ve ödeme işlemleri aşağıdaki \"BAŞVUR\" seçeneği ile Ön kayıt işlemi tamamlandıktan sonra kursiyer adayı, online ödeme sayfasına yönlendirilecektir. KESİN KAYIT TARİHİ \"KONTENJANLAR DAHİLİNDE\" 15 ŞUBAT 2026 PAZARTESİ GÜNÜ MESAİ BİTİMİNE KADAR UZATILMIŞ"
+                "description": "Sayın Kursiyerler ve Kursiyer Adaylarımız, ŞUBAT 2027 DÖNEMİ KURSLARIMIZ 22 ŞUBAT - 14 MAYIS 2027 TARİHLERİ ARASINDA YÜRÜTÜLECEKTİR. ** Kurslar Koordinatörlüğü olarak KREDİ KARTI / BANKA KARTI İLE ONLİNE ÖDEME sistemine geçilmiştir. Kurs başvuruları ve ödeme işlemleri aşağıdaki \"BAŞVUR\" seçeneği ile Ön kayıt işlemi tamamlandıktan sonra kursiyer adayı, online ödeme sayfasına yönlendirilecektir. KESİN KAYIT TARİHİ \"KONTENJANLAR DAHİLİNDE\" 16 ŞUBAT 2027 SALI GÜNÜ MESAİ BİTİMİNE KADAR DEVAM EDECEKTİ"
             },
             {
                 "title": "EKİM 2026 \r\nDÖNEMİ GENEL DİL GRUPLARIMIZ İLE ÖZEL AMAÇLI KURSLARIMIZIN SİSTEME BAĞLANMA VE ARŞİV İZLEME DUYURUSU",
@@ -6825,7 +6872,7 @@
     {
         "entity": "Türkçe ve Sosyal Bilimler Eğitimi Bölümü",
         "url": "https://turkceegitimi.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:09.284667",
+        "last_updated": "2026-12-28T18:51:50.864207",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi Final Sınav Takvimi",
@@ -6872,7 +6919,7 @@
     {
         "entity": "Yeni ve Temiz Enerji Uygulama ve Araştırma Merkezi (YETAM)",
         "url": "https://yetam.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.762419",
+        "last_updated": "2026-12-28T18:51:50.401048",
         "items": [
             {
                 "title": "YETAM Müdürü Prof. Dr. Murat KADEMLİ'nin Cezeri Yeşil Teknoloji MTAL Sektörel Mükemmeliyet Merkezi Ziyareti",
@@ -6911,7 +6958,7 @@
     {
         "entity": "Yükseköğretimin Yönetimi Ana Bilim Dalı",
         "url": "https://yoy.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:05.721269",
+        "last_updated": "2026-12-28T18:51:48.404533",
         "items": [
             {
                 "title": "2025-2026 Bahar Yarıyılı Ders programına buradan ulaşabilirsiniz...",
@@ -6958,7 +7005,7 @@
     {
         "entity": "Yabancı Diller Yüksekokulu",
         "url": "https://ydyo.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:07.115776",
+        "last_updated": "2026-12-28T18:51:49.876251",
         "items": [
             {
                 "title": "2026-2027 Bahar Yandal / Çift Anadal Sınav Takvimi",
@@ -7005,7 +7052,7 @@
     {
         "entity": "Egzersiz ve Spor Bilimleri Bölümü",
         "url": "https://esb.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:09.061039",
+        "last_updated": "2026-12-28T18:51:50.338261",
         "items": [
             {
                 "title": "Doç. Dr. Şenay AKIN, European Journal of Preventive Cardiology dergisinin 2024 yılı \"En İyi Hakemler\" listesine girmiştir",
@@ -7036,7 +7083,7 @@
     {
         "entity": "Bologna Koordinatörlüğü",
         "url": "https://hubologna.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.158794",
+        "last_updated": "2026-12-28T18:51:50.121996",
         "items": [
             {
                 "title": "Bologna Koordinatörlüğü 2025 Yılı İzleme ve Değerlendirme Raporu yayınlandı.",
@@ -7083,7 +7130,7 @@
     {
         "entity": "HÜ Kütüphaneleri İç Kontrol Sistemi",
         "url": "https://libraryworkflows.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:19.198555",
+        "last_updated": "2026-12-28T18:52:01.153342",
         "items": [
             {
                 "title": "Anketler",
@@ -7114,7 +7161,7 @@
     {
         "entity": "Sürdürülebilir Kalkınma Koordinatörlüğü",
         "url": "https://surdurulebilirkalkinma.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:09.498729",
+        "last_updated": "2026-12-28T18:51:50.985139",
         "items": [
             {
                 "title": "Hacettepe Üniversitesi dünyada 121. sırada",
@@ -7161,8 +7208,16 @@
     {
         "entity": "İngiliz Dili Eğitimi Ana Bilim Dalı",
         "url": "https://elt.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:09.597416",
+        "last_updated": "2026-12-28T18:51:51.051061",
         "items": [
+            {
+                "title": "Değerli öğrencilerimiz, 2026-2027 Akademik Yılı Güz Dönemi Lisans ve Lisansüstü Final Sınavları Takv...",
+                "link": "https://elt.hacettepe.edu.tr/tr/degerli_ogrencilerimiz_2026202-578",
+                "date": "28.12.2026 00:00",
+                "source": "İngiliz Dili Eğitimi Ana Bilim Dalı",
+                "entity": "İngiliz Dili Eğitimi Ana Bilim Dalı",
+                "description": "2026-2027 Akademik Yılı Güz Dönemi Lisans ve Lisansüstü Final Sınavları Takvimi"
+            },
             {
                 "title": "2026-2027 Akademik Yılı Güz Dönemi Ana Bilim Dalı-Öğrenci Buluşmamız, lisans öğrencilerimiz ve öğret...",
                 "link": "https://elt.hacettepe.edu.tr/tr/20262027_akademik_yili_guz_don-574",
@@ -7170,14 +7225,6 @@
                 "source": "İngiliz Dili Eğitimi Ana Bilim Dalı",
                 "entity": "İngiliz Dili Eğitimi Ana Bilim Dalı",
                 "description": "İngiliz Dili Eğitimi Ana Bilim Dalı Öğrenci Buluşması sunusu için tıklayınız."
-            },
-            {
-                "title": "İngiliz Dili Eğitimi Ana Bilim Dalı-Öğrenci Buluşması Duyurusu",
-                "link": "https://elt.hacettepe.edu.tr/tr/ingiliz_dili_egitimi_ana_bilim-572",
-                "date": "20.10.2026 00:00",
-                "source": "İngiliz Dili Eğitimi Ana Bilim Dalı",
-                "entity": "İngiliz Dili Eğitimi Ana Bilim Dalı",
-                "description": "Sevgili Öğrencilerimiz, 22 Ekim 2026 tarihinde saat 19.30’da İngiliz Dili Eğitimi Ana Bilim Dalı-Öğrenci Buluşması gerçekleşecektir. Etkinliğin Google Meet bağlantısını aşağıdaki şekilde sunulmuştur. İngiliz Dili Eğitimi Ana Bilim Dalı Öğrenci Buluşması Perşembe, 22 Ekim· 19.30 https://meet.google.com/wdr-neik-zjm Katılımınızı önemle rica ederiz."
             },
             {
                 "title": "Sevgili öğrencilerimiz, 2026-2027 Akademik Yılı Güz Dönemi Lisans ders programına, Şube Bölünmelerin...",
@@ -7200,7 +7247,7 @@
     {
         "entity": "Eğitim Ölçme ve Değerlendirme Ana Bilim Dalı",
         "url": "https://eod.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:08.942372",
+        "last_updated": "2026-12-28T18:51:50.554318",
         "items": [
             {
                 "title": "2026-2027 Güz Dönemi EÖD lisansüstü ders programı için tıklayınız. Bu belgeyi daima çevrimiçi kullanınız.",
@@ -7215,7 +7262,7 @@
     {
         "entity": "Yapay Zeka Mühendisliği Bölümü",
         "url": "https://ai.hacettepe.edu.tr",
-        "last_updated": "2026-12-27T15:15:13.791120",
+        "last_updated": "2026-12-28T18:51:54.884525",
         "items": [
             {
                 "title": "HUBBM & AIN 2026–2027 Fall Semester Midterm Schedule",
